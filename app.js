@@ -78,16 +78,21 @@
     var prev = wk[j - 1], next = wk[j + 1];
     document.title = p.id + '｜三段式詳解';
     var opts = p.options && p.options.length ? '<ul class="opts">' + p.options.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('') + '</ul>' : '';
+    function figs(k) {
+      return (p.figs || []).filter(function (f) { return f.step === k; }).map(function (f) {
+        return '<figure class="sfig"><img src="' + f.src + '" alt="' + esc(f.cap || '圖解') + '" loading="lazy">' + (f.cap ? '<figcaption>' + esc(f.cap) + '</figcaption>' : '') + '</figure>';
+      }).join('');
+    }
     var s3 = p.pending
       ? paras(p.s3) + '<p class="pending"><b>本題詳解校對中：</b>' + esc(p.pending) + '</p>'
-      : paras(p.s3) + '<div class="ans">答案　' + esc(p.answer) + '</div>';
+      : paras(p.s3) + figs('s3') + '<div class="ans">答案　' + esc(p.answer) + '</div>';
     var h = '<div class="crumb"><a href="./">首頁</a><span>/</span><a href="?w=' + p.week + '">Week ' + p.week + '</a></div>' +
       '<div class="qhead"><span class="lab">' + esc(p.id) + '</span><span class="chip">' + esc(p.type || '') + '</span>' + stars(p.stars) + '</div>' +
       '<p class="src">出處：' + esc(p.src) + '</p>' +
       '<div class="qcard"><div class="stem">' + paras(p.question) + '</div>' + (p.fig ? '<img class="fig" src="' + p.fig + '" alt="題目附圖">' : '') + opts + (p.note ? '<p class="note">' + esc(p.note) + '</p>' : '') + '</div>' +
       '<div class="steps">' +
-      step(1, 's1', '破題關鍵', '先看這裡，再自己算一次', paras(p.s1), false) +
-      step(2, 's2', '解題路線', '還是卡住？看看該怎麼走', paras(p.s2), true) +
+      step(1, 's1', '破題關鍵', '先看這裡，再自己算一次', paras(p.s1) + figs('s1'), false) +
+      step(2, 's2', '解題路線', '還是卡住？看看該怎麼走', paras(p.s2) + figs('s2'), true) +
       step(3, 's3', '完整詳解', '對答案、檢查每一步', s3, true) +
       '</div>' +
       '<div class="nav">' + (prev ? '<a href="' + link(prev) + '">上一題 ' + esc(prev.id) + '</a>' : '<span>上一題</span>') +

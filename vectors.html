@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>向量專題｜三段式防劇透線上詳解</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="katex/katex.min.css" />
+  <script defer src="katex/katex.min.js"></script>
+  <script defer src="katex/contrib/auto-render.min.js"></script>
+  <style>
+    .set-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0; }
+    .set-btn {
+      padding: 7px 12px; border-radius: 10px; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink); cursor: pointer; font: inherit; font-size: 14px; font-weight: 700;
+    }
+    .set-btn.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .filters input, .filters select {
+      font: inherit; font-size: 14px; padding: 9px 12px; border: 1px solid var(--line);
+      border-radius: 10px; background: #fff; color: var(--ink);
+    }
+    .filters input { flex: 1; min-width: 200px; }
+    .problem-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 16px; margin-bottom: 14px;
+    }
+    .problem-meta { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+    .q-badge { background: var(--ink); color: #fff; padding: 2px 8px; border-radius: 6px; font-weight: 800; font-size: 13px; }
+    .tag-role { background: #ecfdf5; color: #047857; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .tag-theory { background: #eff6ff; color: #1d4ed8; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .q-src { font-size: 12px; color: var(--mute); margin-left: auto; }
+    .problem-stem { line-height: 1.75; margin-bottom: 10px; }
+    .options-list { display: grid; gap: 4px; margin-bottom: 10px; font-size: 15px; }
+    .hint-controls { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+    .btn {
+      font: inherit; font-size: 14px; font-weight: 700; padding: 8px 13px; border-radius: 10px;
+      border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-hint1 { background: var(--s1-bg); color: var(--s1); border-color: #99f6e4; }
+    .btn-hint2 { background: var(--s2-bg); color: var(--s2); border-color: #bfdbfe; }
+    .btn-sol   { background: var(--s3-bg); color: var(--s3); border-color: #fed7aa; }
+    .reveal-box { margin-top: 10px; padding: 12px 14px; border-radius: 10px; font-size: 15px; line-height: 1.7; }
+    .reveal-h1 { background: var(--s1-bg); border: 1px solid #99f6e4; }
+    .reveal-h2 { background: var(--s2-bg); border: 1px solid #bfdbfe; }
+    .reveal-sol { background: var(--s3-bg); border: 1px solid #fed7aa; }
+    .hidden { display: none !important; }
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(20, 33, 61, 0.55); z-index: 50;
+      display: flex; align-items: flex-start; justify-content: center; padding: 18px 12px; overflow-y: auto;
+    }
+    .modal-box {
+      width: 100%; max-width: 720px; background: var(--bg); border-radius: var(--radius);
+      padding: 14px; box-shadow: 0 20px 50px rgba(0,0,0,0.25); margin-top: 20px;
+    }
+    .modal-close {
+      float: right; font: inherit; font-size: 14px; font-weight: 700; padding: 6px 12px;
+      border-radius: 8px; border: 1px solid var(--line); background: #fff; cursor: pointer; margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">V</span>
+      <span class="brand-text">
+        <b>向量專題｜三段式防劇透線上詳解</b>
+        <small>108 課綱 數A · 點回首頁可看原本五週衝刺詳解</small>
+      </span>
+    </a>
+  </header>
+
+  <main class="wrap">
+    <h1>向量專題詳解庫</h1>
+    <p class="lead">點選下方步驟按鈕逐步解鎖提示，建議先思考 Step 1 與 Step 2 再看完整詳解。</p>
+
+    <div class="set-tabs" id="set-tabs">
+      <button class="set-btn active" data-set="ALL">全部題目 (200題)</button>
+      <button class="set-btn" data-set="DIAG">診斷考卷 (8題)</button>
+      <button class="set-btn" data-set="V1">平面向量內積 (48題)</button>
+      <button class="set-btn" data-set="V2">行列式與向量外積 (48題)</button>
+      <button class="set-btn" data-set="V3">空間向量 (48題)</button>
+      <button class="set-btn" data-set="APP">向量應用與二階行列式 (48題)</button>
+    </div>
+
+    <div class="filters">
+      <input id="filter-q" placeholder="輸入題號（如 APP-01、DOT-05、CRS-12、SPC-24）或關鍵字..." />
+      <select id="filter-day">
+        <option value="ALL">全部天數 (Day 1 - Day 8)</option>
+        <option value="Day 1">Day 1</option>
+        <option value="Day 2">Day 2</option>
+        <option value="Day 3">Day 3</option>
+        <option value="Day 4">Day 4</option>
+        <option value="Day 5">Day 5</option>
+        <option value="Day 6">Day 6</option>
+        <option value="Day 7">Day 7</option>
+        <option value="Day 8">Day 8</option>
+      </select>
+    </div>
+
+    <div id="problem-list"></div>
+    <footer class="foot">向量專題三段式詳解 · 僅供練習檢討使用</footer>
+  </main>
+
+  <div class="modal-backdrop hidden" id="solver-modal">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close">關閉</button>
+      <div style="clear:both;"></div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="vectors_data.js"></script>
+  <script>
+  (function () {
+    const DATA = window.VECTORS_DATA || [];
+    let currentSet = "ALL";
+    let query = "";
+    let dayFilter = "ALL";
+
+    function renderMath(el) {
+      if (window.renderMathInElement && el) {
+        window.renderMathInElement(el, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "$", right: "$", display: false }
+          ],
+          throwOnError: false
+        });
+      }
+    }
+
+    window.toggleReveal = function (id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle("hidden");
+    };
+
+    function renderCardHTML(p, prefix) {
+      const uid = `${prefix}-${p.id}`;
+      const opts = (p.options || []).map(o => `<div>(${o.label}) ${o.content}</div>`).join("");
+      const ansText = (p.answer || []).join("、");
+      return `
+        <div class="problem-card">
+          <div class="problem-meta">
+            <span class="q-badge">${p.id}</span>
+            ${p.day ? `<span class="tag-role">${p.day} · ${p.role || ""}</span>` : ""}
+            <span class="tag-theory">${p.topic}</span>
+            <span class="q-src">${p.source}</span>
+          </div>
+          <div class="problem-stem">${p.stem}</div>
+          ${opts ? `<div class="options-list">${opts}</div>` : ""}
+          <div class="hint-controls">
+            <button class="btn btn-hint1" onclick="toggleReveal('${uid}-h1')">Step 1 破題關鍵</button>
+            <button class="btn btn-hint2" onclick="toggleReveal('${uid}-h2')">Step 2 解題路線</button>
+            <button class="btn btn-sol" onclick="toggleReveal('${uid}-sol')">Step 3 完整詳解</button>
+          </div>
+          <div id="${uid}-h1" class="reveal-box reveal-h1 hidden">
+            <strong>Step 1 破題關鍵：</strong><br>${p.hint1}
+          </div>
+          <div id="${uid}-h2" class="reveal-box reveal-h2 hidden">
+            <strong>Step 2 解題路線：</strong><br>${p.hint2}
+          </div>
+          <div id="${uid}-sol" class="reveal-box reveal-sol hidden">
+            <strong>Step 3 完整詳解（答案：${ansText}）：</strong><br>${p.solution}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderList() {
+      const container = document.getElementById("problem-list");
+      const filtered = DATA.filter(p => {
+        if (currentSet !== "ALL" && p.set !== currentSet) return false;
+        if (dayFilter !== "ALL" && !(p.day || "").startsWith(dayFilter)) return false;
+        if (query) {
+          const q = query.toLowerCase();
+          return p.id.toLowerCase().includes(q) || p.stem.toLowerCase().includes(q) || p.topic.toLowerCase().includes(q);
+        }
+        return true;
+      });
+      container.innerHTML = filtered.length
+        ? filtered.map(p => renderCardHTML(p, "list")).join("")
+        : `<p style="color:var(--mute);padding:20px;">找不到符合條件的題目。</p>`;
+      renderMath(container);
+    }
+
+    function openModal(qid) {
+      const p = DATA.find(x => x.id.toUpperCase() === qid.toUpperCase());
+      if (!p) return;
+      const body = document.getElementById("modal-body");
+      body.innerHTML = renderCardHTML(p, "modal");
+      document.getElementById("solver-modal").classList.remove("hidden");
+      renderMath(body);
+    }
+
+    document.getElementById("modal-close").addEventListener("click", () => {
+      document.getElementById("solver-modal").classList.add("hidden");
+    });
+    document.getElementById("solver-modal").addEventListener("click", e => {
+      if (e.target.id === "solver-modal") document.getElementById("solver-modal").classList.add("hidden");
+    });
+
+    document.querySelectorAll(".set-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".set-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentSet = btn.dataset.set;
+        renderList();
+      });
+    });
+
+    document.getElementById("filter-q").addEventListener("input", e => {
+      query = e.target.value.trim();
+      renderList();
+    });
+    document.getElementById("filter-day").addEventListener("change", e => {
+      dayFilter = e.target.value;
+      renderList();
+    });
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderList();
+      const params = new URLSearchParams(window.location.search);
+      const qParam = params.get("q");
+      if (qParam) openModal(qParam);
+    });
+  })();
+  </script>
+</body>
+</html>

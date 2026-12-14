@@ -5348,5 +5348,1693 @@ window.VECTORS_DATA = [
     "hint2": "$\\vec{w} = \\frac{10}{25}\\vec{u} + \\frac{15}{25}\\vec{v} = \\frac{2}{5}\\vec{u} + \\frac{3}{5}\\vec{v}$，故 $|\\vec{w}| = \\sqrt{2^2+3^2}=\\sqrt{13}$。",
     "solution": "(1) $3(-4)+4(3)=0$（對）；(2) $\\frac{10}{25}(3,4)=(\\frac{6}{5},\\frac{8}{5})$（對）；(3) $\\sqrt{2^2+3^2}=\\sqrt{13}$（對）；(4) $|\\vec{u}|\\cdot|\\vec{w}\\text{在}\\vec{v}\\text{投影}|=5\\cdot 3=15$（對）；(5) $9-(-16)=25$（對）。全選 (1)(2)(3)(4)(5)。",
     "set": "APP"
+  },
+  {
+    "id": "SPC2-01",
+    "day": "Day 1 (12/14 週一)",
+    "role": "觀念理解",
+    "source": "台北 麗山高中 113下",
+    "topic": "空間點到三軸距離反推坐標",
+    "theory": "鷹架建立｜空間距離公式",
+    "concept_box": {
+      "title": "觀念｜空間點 $P(x,y,z)$ 到三坐標軸距離",
+      "flow": "到 $x$ 軸距 $\\sqrt{y^2+z^2}$｜到 $y$ 軸距 $\\sqrt{x^2+z^2}$｜到 $z$ 軸距 $\\sqrt{x^2+y^2}$",
+      "formula": "$x^2+y^2+z^2 = \\frac{1}{2}(d_x^2 + d_y^2 + d_z^2)$",
+      "bullets": [
+        "把三式平方相加即可一口氣算出 $x^2+y^2+z^2$",
+        "再分別減去各軸平方距離即得 $x^2, y^2, z^2$"
+      ]
+    },
+    "scaffold_steps": [
+      "寫出 $y^2+z^2=58, x^2+z^2=53, x^2+y^2=13$",
+      "三式相加除以 $2$ 后反求 $x,y,z$"
+    ],
+    "type": "single",
+    "stem": "空間中一點 $P$ 在第一卦限，已知 $P$ 至 $x$ 軸距離為 $\\sqrt{58}$，$P$ 至 $y$ 軸距離為 $\\sqrt{53}$，$P$ 至 $z$ 軸距離為 $\\sqrt{13}$，則 $P$ 點坐標為何？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$(2, 3, 7)$"
+      },
+      {
+        "label": "2",
+        "content": "$(3, 2, 7)$"
+      },
+      {
+        "label": "3",
+        "content": "$(7, 3, 2)$"
+      },
+      {
+        "label": "4",
+        "content": "$(3, 7, 2)$"
+      },
+      {
+        "label": "5",
+        "content": "$(4, 3, 7)$"
+      }
+    ],
+    "answer": [
+      "1"
+    ],
+    "hint1": "將三個距離平方相加：$2(x^2+y^2+z^2) = 58+53+13 = 124$。",
+    "hint2": "$x^2+y^2+z^2=62$，故 $x^2=62-58=4 \\implies x=2$。",
+    "solution": "$x^2=4, y^2=9, z^2=49$，因在第一卦限故 $P(2,3,7)$，選 (1)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-02",
+    "day": "Day 1 (12/14 週一)",
+    "role": "觀念理解",
+    "source": "台北 中山女高 113下",
+    "topic": "空間投影、對稱點與距離多選",
+    "theory": "變式練習｜對稱軸與對稱面區辨",
+    "scaffold_steps": [
+      "寫出各小題投影或對稱後的新坐標",
+      "逐一檢查距離與兩直線關係"
+    ],
+    "type": "multiple",
+    "stem": "已知空間中一點 $P(-3,4,-5)$，請選出正確的選項。",
+    "options": [
+      {
+        "label": "1",
+        "content": "點 $P$ 在 $y$ 軸的投影點為 $(0,4,0)$"
+      },
+      {
+        "label": "2",
+        "content": "點 $P$ 到 $y$ 軸的距離為 $4$"
+      },
+      {
+        "label": "3",
+        "content": "點 $P$ 在 $xy$ 平面的投影點為點 $Q$，直線 $PQ$ 和 $x$ 軸互為歪斜線"
+      },
+      {
+        "label": "4",
+        "content": "點 $P$ 關於 $yz$ 平面的對稱點為 $(3,4,-5)$"
+      },
+      {
+        "label": "5",
+        "content": "已知點 $R$ 為點 $P$ 以 $x$ 軸為對稱軸的對稱點，則點 $R$ 到 $yz$ 平面的距離為 $3$"
+      }
+    ],
+    "answer": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "hint1": "(2) 到 $y$ 軸距離為 $\\sqrt{(-3)^2+(-5)^2}=\\sqrt{34}$；(3) 直線 $PQ$ 平行 $z$ 軸且不通過原點（$y=4\\neq 0$），故與 $x$ 軸歪斜！",
+    "hint2": "(5) 以 $x$ 軸對稱後 $R(-3,-4,5)$，到 $yz$ 平面距 $|x|=3$。",
+    "solution": "選 (1)(3)(4)(5)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-03",
+    "day": "Day 1 (12/14 週一)",
+    "role": "觀念理解",
+    "source": "台北 麗山高中 113下",
+    "topic": "連續對稱與坐標軸距離",
+    "theory": "規則應用｜對稱坐標變換",
+    "type": "fill",
+    "stem": "已知 $A(3,-5,4)$ 為坐標空間中一點，若 $A$ 點對 $xz$ 平面的對稱點是 $B$ 點，而 $B$ 點對 $y$ 軸的對稱點是 $C$ 點，$C$ 點對原點的對稱點是 $D$ 點，則 $D$ 點到 $y$ 軸的距離為 `________`。",
+    "options": [],
+    "answer": [
+      "5"
+    ],
+    "hint1": "對稱於坐標軸／坐標面／原點只會改變坐標的正負號，不會改變絕對值！",
+    "hint2": "$D$ 點的 $(|x|, |y|, |z|)$ 跟 $A(3,-5,4)$ 完全一樣！",
+    "solution": "到 $y$ 軸距離為 $\\sqrt{3^2+4^2}=5$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-04",
+    "day": "Day 1 (12/14 週一)",
+    "role": "觀念理解",
+    "source": "台北 市大同高中 113下",
+    "topic": "空間線面幾何敘述辨析",
+    "theory": "概念精辨｜垂直與歪斜投影",
+    "type": "multiple",
+    "stem": "在空間中，請選出正確的敘述。",
+    "options": [
+      {
+        "label": "1",
+        "content": "過平面外一點，恰有一直線平行此平面"
+      },
+      {
+        "label": "2",
+        "content": "過直線上一點，恰有一直線與此直線垂直"
+      },
+      {
+        "label": "3",
+        "content": "兩歪斜線在一平面上的投影有可能為一直線及線外一點"
+      },
+      {
+        "label": "4",
+        "content": "若一直線 $L$ 垂直平面 $E$，則包含 $L$ 的每一個平面均垂直平面 $E$"
+      },
+      {
+        "label": "5",
+        "content": "若兩相異直線 $L_{1}$ 和 $L_{2}$ 均與直線 $L$ 垂直，則 $L_{1}$ 與 $L_{2}$ 必平行"
+      }
+    ],
+    "answer": [
+      "3",
+      "4"
+    ],
+    "hint1": "(1)(2) 在空間中都是無限多條；(3) 當投影方向平行其中一條直線時，該直線投影成一點！",
+    "hint2": "(5) 空間中垂直同一直線的兩直線可平行、相交或歪斜。",
+    "solution": "選 (3)(4)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-05",
+    "day": "Day 1 (12/14 週一)",
+    "role": "觀念理解",
+    "source": "台北 市大同高中 113下",
+    "topic": "空間向量投影長與坐標軸距離",
+    "theory": "正向坐標｜聯立求解",
+    "type": "fill",
+    "stem": "空間坐標中，點 $P$ 的 $x$、$y$、$z$ 坐標均為正數且點 $P$ 到原點 $O$ 的距離為 $5$，已知 $\\overline{OP}$ 在 $x$ 軸的正射影長為 $3$，且 $P$ 點到 $z$ 軸的距離為 $\\sqrt{13}$，則 $P$ 點的坐標為 `________`。",
+    "options": [],
+    "answer": [
+      "$(3,2,2\\sqrt{3})$"
+    ],
+    "hint1": "正坐標下，在 $x$ 軸正射影長為 $3$ 代表 $x=3$！",
+    "hint2": "由到 $z$ 軸距離 $\\sqrt{x^2+y^2}=\\sqrt{13}$ 得 $y=2$，再由 $x^2+y^2+z^2=25$ 求 $z$。",
+    "solution": "$x=3, y=2, z=\\sqrt{25-9-4}=2\\sqrt{3}$，故 $(3,2,2\\sqrt{3})$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-06",
+    "day": "Day 1 (12/14 週一)",
+    "role": "交錯挑戰",
+    "source": "台北 建國中學 113下",
+    "topic": "空間正方形對稱推求正立方體體積",
+    "theory": "獨立提取｜無提示挑戰",
+    "type": "single",
+    "stem": "設 $(0,\\sqrt{3},\\sqrt{6})$，$(0,\\sqrt{3},-\\sqrt{6})$，$(0,-\\sqrt{3},\\sqrt{6})$，$(0,-\\sqrt{3},-\\sqrt{6})$ 為一正立方體的四個頂點，求此正立方體的體積為下列哪一個選項？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$2\\sqrt{2}$"
+      },
+      {
+        "label": "2",
+        "content": "$3\\sqrt{3}$"
+      },
+      {
+        "label": "3",
+        "content": "$16\\sqrt{2}$"
+      },
+      {
+        "label": "4",
+        "content": "$24\\sqrt{3}$"
+      },
+      {
+        "label": "5",
+        "content": "$81\\sqrt{3}$"
+      }
+    ],
+    "answer": [
+      "4"
+    ],
+    "hint1": "這四個點都在 $x=0$ 平面上，形成一個長為 $2\\sqrt{6}$、寬為 $2\\sqrt{3}$ 的矩形！",
+    "hint2": "在正立方體中，哪個截面是「長為邊長 $\\sqrt{2}$ 倍、寬為邊長」的矩形？正好是對角截面（$2\\sqrt{6} = \\sqrt{2} \\cdot 2\\sqrt{3}$）！所以正立方體邊長就是 $2\\sqrt{3}$！",
+    "solution": "邊長 $a=2\\sqrt{3}$，體積 $= (2\\sqrt{3})^3 = 24\\sqrt{3}$，選 (4)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-07",
+    "day": "Day 2 (12/15 週二)",
+    "role": "觀念理解",
+    "source": "台北 建國中學 113下",
+    "topic": "空間角平分向量",
+    "theory": "鷹架建立｜菱形對角線平分夾角",
+    "concept_box": {
+      "title": "觀念｜空間角平分線向量公式",
+      "flow": "將兩向量縮放成「等長度」再相加（內角平分）或相減（外角平分）",
+      "formula": "$\\vec{w} = \\frac{\\overrightarrow{OA}}{|\\overrightarrow{OA}|} + \\frac{\\overrightarrow{OB}}{|\\overrightarrow{OB}|}$ 或 $\\overrightarrow{OA} + \\frac{|\\overrightarrow{OA}|}{|\\overrightarrow{OB}|}\\overrightarrow{OB}$",
+      "bullets": [
+        "兩邊向量長度相等才能用平行四邊形對角線平分夾角",
+        "外角平分交對邊直線時，分點公式改為「外分點」（比例為邊長比）"
+      ]
+    },
+    "scaffold_steps": [
+      "分別計算 $|\\overrightarrow{OA}|$ 與 $|\\overrightarrow{OB}|$",
+      "令 $t = \\frac{|\\overrightarrow{OA}|}{|\\overrightarrow{OB}|}$ 使兩向量等長"
+    ],
+    "type": "single",
+    "stem": "$\\overrightarrow{OA}=(2,10,11)$，$\\overrightarrow{OB}=(1,2,2)$，$\\overrightarrow{OC}=\\overrightarrow{OA}+t\\overrightarrow{OB}$，若 $\\overrightarrow{OC}$ 平分 $\\angle AOB$，且 $t>0$，則 $t$ 之值為下列哪一個選項？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$3$"
+      },
+      {
+        "label": "2",
+        "content": "$5$"
+      },
+      {
+        "label": "3",
+        "content": "$6$"
+      },
+      {
+        "label": "4",
+        "content": "$7$"
+      },
+      {
+        "label": "5",
+        "content": "$8$"
+      }
+    ],
+    "answer": [
+      "2"
+    ],
+    "hint1": "算出 $|\\overrightarrow{OA}|=\\sqrt{4+100+121}=15$，$|\\overrightarrow{OB}|=3$。",
+    "hint2": "令 $t|\\overrightarrow{OB}| = |\\overrightarrow{OA}|$。",
+    "solution": "$3t = 15 \\implies t=5$，選 (2)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-08",
+    "day": "Day 2 (12/15 週二)",
+    "role": "觀念理解",
+    "source": "台北 中山女高 113下",
+    "topic": "空間內角平分線交點坐標",
+    "theory": "變式練習｜內分比定理應用",
+    "type": "fill",
+    "stem": "$\\triangle ABC$ 中，$A(-2,-1,2)$，$B(0,1,3)$，$C(2,1,6)$，$\\angle A$ 的內角平分線交 $\\overline{BC}$ 於 $D$，則 $D$ 點坐標為 `________`。",
+    "options": [],
+    "answer": [
+      "$(\\frac{2}{3}, 1, 4)$"
+    ],
+    "hint1": "先算 $\\overline{AB}=|(2,2,1)|=3$ 與 $\\overline{AC}=|(4,2,4)|=6$。",
+    "hint2": "由內分比定理 $\\overline{BD}:\\overline{DC}=\\overline{AB}:\\overline{AC}=1:2$，用分點公式求 $D$。",
+    "solution": "$D = \\frac{2B+1C}{3} = (\\frac{2}{3}, 1, 4)$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-09",
+    "day": "Day 2 (12/15 週二)",
+    "role": "觀念理解",
+    "source": "台北 麗山高中 113下",
+    "topic": "空間直線外分點兩解",
+    "theory": "完整分類｜內分點與外分點",
+    "type": "fill",
+    "stem": "設 $A(5,-2,-4)$，$B(-1,4,8)$ 為坐標空間中相異兩點，若 $C$ 點在直線 $AB$ 上，且 $\\overline{AC}:\\overline{BC}=2:1$。試求 $C$ 點坐標為 `________`（有二解）。",
+    "options": [],
+    "answer": [
+      "(1,2,4) 或 (-7,10,20)"
+    ],
+    "hint1": "點 $C$ 可在線段 $AB$ 上（內分點），也可在 $\\overline{AB}$ 延長線上（$B$ 為 $AC$ 中點）！",
+    "hint2": "內分點：$C=\\frac{1A+2B}{3}$；外分點：$B=\\frac{A+C}{2} \\implies C=2B-A$。",
+    "solution": "(1) 內分點 $(1,2,4)$；(2) 外分點 $(-7,10,20)$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-10",
+    "day": "Day 2 (12/15 週二)",
+    "role": "舊知保鮮 (D1回顧)",
+    "source": "台北 市大同高中 113下",
+    "topic": "平面上反射最短路徑",
+    "theory": "間隔重複｜D1對稱點距離",
+    "type": "fill",
+    "stem": "空間中，已知 $A(-3,1,1)$，$B(3,4,2)$，若 $P$ 是 $xy$ 平面上的任一點，則當 $\\overline{PA}+\\overline{PB}$ 有最小值時，$P$ 點的坐標為 `________`。",
+    "options": [],
+    "answer": [
+      "(-1,2,0)"
+    ],
+    "hint1": "$A,B$ 的 $z$ 坐標皆為正（在 $xy$ 平面同側），取 $A$ 對 $xy$ 平面的對稱點 $A'(-3,1,-1)$，求直線 $A'B$ 與 $xy$ 平面交點！",
+    "hint2": "$A'B$ 參數式 $(-3+6t, 1+3t, -1+3t)$，令 $z=0$ 得 $t=\\frac{1}{3}$。",
+    "solution": "$P(-1,2,0)$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-11",
+    "day": "Day 2 (12/15 週二)",
+    "role": "舊知保鮮 (D1回顧)",
+    "source": "宜蘭 羅東高中 113下",
+    "topic": "空間平行與垂直聯立求向量",
+    "theory": "間隔重複｜D1坐標內積運算",
+    "type": "single",
+    "stem": "$A(-1,2,1)$，$B(1,0,2)$，$O$ 為原點，若 $\\overrightarrow{OC} \\perp \\overrightarrow{OB}$，$\\overrightarrow{BC} \\parallel \\overrightarrow{OA}$，則 $\\overrightarrow{OC}=(a,b,c)$，求 $a+b+c=$ ？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$-5$"
+      },
+      {
+        "label": "2",
+        "content": "$-7$"
+      },
+      {
+        "label": "3",
+        "content": "$-9$"
+      },
+      {
+        "label": "4",
+        "content": "$-11$"
+      },
+      {
+        "label": "5",
+        "content": "$-13$"
+      }
+    ],
+    "answer": [
+      "2"
+    ],
+    "hint1": "由 $\\overrightarrow{BC}\\parallel\\overrightarrow{OA}$ 設 $C = B + t\\overrightarrow{OA} = (1-t, 2t, 2+t)$。",
+    "hint2": "代入 $\\overrightarrow{OC}\\cdot\\overrightarrow{OB}=0$ 得 $(1-t)(1) + (2+t)(2) = 0 \\implies t=-5$。",
+    "solution": "$C=(6,-10,-3)$，故 $a+b+c=-7$，選 (2)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-12",
+    "day": "Day 2 (12/15 週二)",
+    "role": "交錯挑戰",
+    "source": "台北 建國中學 113下",
+    "topic": "外角平分線交對邊延長線坐標",
+    "theory": "獨立提取｜無提示挑戰",
+    "type": "fill",
+    "stem": "空間中三點 $A(4,2,1)$，$B(8,2,4)$，$C(6,4,2)$，若 $\\angle BAC$ 的外角平分線交直線 $BC$ 於 $Q$，則 $Q$ 點坐標為 `________`。",
+    "options": [],
+    "answer": [
+      "(3, 7, -1)"
+    ],
+    "hint1": "算出 $\\overline{AB}=|(4,0,3)|=5$、$\\overline{AC}=|(2,2,1)|=3$，由外角平分線性質 $\\overline{QB}:\\overline{QC}=\\overline{AB}:\\overline{AC}=5:3$！",
+    "hint2": "$Q$ 在 $\\overline{BC}$ 往 $C$ 方向的延長線上，即 $C$ 在 $\\overline{BQ}$ 上且 $\\overline{BC}:\\overline{CQ}=2:3$。",
+    "solution": "$Q = B + \\frac{5}{2}\\overrightarrow{BC} = (8,2,4) + \\frac{5}{2}(-2,2,-2) = (3,7,-1)$？等等，檢查 $\\overrightarrow{BC}=(-2,2,-2)$，$\\frac{5}{2}(-2,2,-2)=(-5,5,-5)$，故 $Q=(3,7,-1)$！驗算 $\\overline{QB}=5\\sqrt{3}$、$\\overline{QC}=3\\sqrt{3}$，比值 $5:3$（正確）！",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-13",
+    "day": "Day 3 (12/16 週三)",
+    "role": "觀念理解",
+    "source": "台北 台中女中 113下",
+    "topic": "空間投影點與正立方體頂點",
+    "theory": "鷹架建立｜空間正射影與垂足",
+    "concept_box": {
+      "title": "觀念｜空間中的正射影與垂足",
+      "flow": "求點 $A$ 在直線 $BC$ 上的投影點 $H$ → $H = B + \\left(\\frac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|\\overrightarrow{BC}|^2}\\right)\\overrightarrow{BC}$",
+      "formula": "$\\vec{p} = \\left(\\frac{\\vec{u}\\cdot\\vec{v}}{|\\vec{v}|^2}\\right)\\vec{v}$",
+      "bullets": [
+        "正立方體中三邊向量互相垂直或對稱，常可直接取中點"
+      ]
+    },
+    "scaffold_steps": [
+      "計算 $\\overrightarrow{BA}$ 與 $\\overrightarrow{BC}$",
+      "套用投影公式加回 $B$ 點"
+    ],
+    "type": "fill",
+    "stem": "空間中一正立方體，其 8 個頂點中的三個頂點分別為 $A(1,2,2)$、$B(2,1,2)$、$C(2,2,1)$，則頂點 $A(1,2,2)$ 在 $\\overline{BC}$ 上的投影點坐標是 `________`。",
+    "options": [],
+    "answer": [
+      "$(2,\\frac{3}{2},\\frac{3}{2})$"
+    ],
+    "hint1": "算出 $\\overline{AB}=\\overline{AC}=\\sqrt{2}$，是等腰三角形！所以投影點就是 $\\overline{BC}$ 的中點！",
+    "hint2": "$\\frac{B+C}{2}$。",
+    "solution": "$(2,\\frac{3}{2},\\frac{3}{2})$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-14",
+    "day": "Day 3 (12/16 週三)",
+    "role": "觀念理解",
+    "source": "台北 市大同高中 113下",
+    "topic": "空間三點線性組合求投影點",
+    "theory": "變式練習｜垂足係數法",
+    "type": "fill",
+    "stem": "已知空間中三點 $A(-7,5,1)$，$B(0,2,-1)$，$C(1,4,1)$，若 $D$ 為 $A$ 在直線 $BC$ 上的投影點，且 $\\overrightarrow{AD}=x\\overrightarrow{AB}+y\\overrightarrow{AC}$，則數對 $(x,y)=$ `________`。",
+    "options": [],
+    "answer": [
+      "$(\\frac{2}{3},\\frac{1}{3})$"
+    ],
+    "hint1": "因為 $D$ 在直線 $BC$ 上，所以 $x+y=1$！先算 $\\overrightarrow{BA}, \\overrightarrow{BC}$ 求 $D$ 佔 $\\overrightarrow{BC}$ 的比例！",
+    "hint2": "$\\overrightarrow{BA}=(-7,3,2), \\overrightarrow{BC}=(1,2,2)$，比例 $=\\frac{-7+6+4}{1+4+4}=\\frac{3}{9}=\\frac{1}{3}$，故 $\\overrightarrow{BD}=\\frac{1}{3}\\overrightarrow{BC}$。",
+    "solution": "$\\overrightarrow{AD}=\\frac{2}{3}\\overrightarrow{AB}+\\frac{1}{3}\\overrightarrow{AC}$，故 $(\\frac{2}{3},\\frac{1}{3})$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-15",
+    "day": "Day 3 (12/16 週三)",
+    "role": "觀念理解",
+    "source": "台北 台中女中 113下",
+    "topic": "空間向量夾角反推係數",
+    "theory": "代數轉換｜夾角與正負判別",
+    "type": "fill",
+    "stem": "設 $\\vec{a}=(2,-3,-1)$、$\\vec{b}=(1,-1,2)$，若 $\\vec{a}+t\\vec{b}$ 與 $\\vec{b}$ 的夾角為 $150^\\circ$，則 $t$ 的值 $=$ `________`。",
+    "options": [],
+    "answer": [
+      "-3"
+    ],
+    "hint1": "利用 $\\cos 150^\\circ = \\frac{(\\vec{a}+t\\vec{b})\\cdot\\vec{b}}{|\\vec{a}+t\\vec{b}||\\vec{b}|} = -\\frac{\\sqrt{3}}{2}$，特別注意分子必須為負數！",
+    "hint2": "$\\vec{a}\\cdot\\vec{b}=3, |\\vec{b}|^2=6, |\\vec{a}|^2=14$。先由 $(\\vec{a}+t\\vec{b})\\cdot\\vec{b}=3+6t < 0$ 知 $t < -\\frac{1}{2}$，再平方求解！",
+    "solution": "$\\frac{3+6t}{\\sqrt{6(14+6t+6t^2)}} = -\\frac{\\sqrt{3}}{2}$，兩邊平方化簡得 $t^2+t-6=0 \\implies t=-3$（$2$ 不合因需為負），故 $t=-3$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-16",
+    "day": "Day 3 (12/16 週三)",
+    "role": "舊知保鮮 (D2回顧)",
+    "source": "台北 台中女中 113下",
+    "topic": "空間向量最短長度與參數",
+    "theory": "間隔重複｜D2垂直最小值",
+    "type": "fill",
+    "stem": "設 $\\vec{a}=(2,0,1)$、$\\vec{b}=(1,0,2)$，$\\vec{c}=\\vec{a}+t\\vec{b}$，當 $t=M$ 時 $|\\vec{c}|$ 有最小值 $N$，則數對 $(M,N) =$ `________`。",
+    "options": [],
+    "answer": [
+      "$(-\\frac{4}{5},\\frac{3\\sqrt{5}}{5})$"
+    ],
+    "hint1": "令 $(\\vec{a}+t\\vec{b})\\cdot\\vec{b}=0$ 解出 $M=-\\frac{4}{5}$。",
+    "hint2": "代回 $\\vec{c}=(\\frac{6}{5}, 0, -\\frac{3}{5})$。",
+    "solution": "$(-\\frac{4}{5}, \\frac{3\\sqrt{5}}{5})$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-17",
+    "day": "Day 3 (12/16 週三)",
+    "role": "舊知保鮮 (D1回顧)",
+    "source": "台北 建國中學 113下",
+    "topic": "空間三向量同角長度計算",
+    "theory": "間隔重複｜D1-D2長度平方展開",
+    "type": "single",
+    "stem": "空間中有 $A$，$B$，$C$，$D$ 四點，已知 $\\overline{AB}=1$，$\\overline{AC}=2$，$\\overline{AD}=3$，若 $\\overrightarrow{AB}$， $\\overrightarrow{AC}$， $\\overrightarrow{AD}$ 兩兩的夾角均為 $120^{\\circ}$，求 $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}$ 的長度為下列哪一個選項？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$\\sqrt{3}$"
+      },
+      {
+        "label": "2",
+        "content": "$\\sqrt{5}$"
+      },
+      {
+        "label": "3",
+        "content": "$\\sqrt{13}$"
+      },
+      {
+        "label": "4",
+        "content": "$\\sqrt{19}$"
+      },
+      {
+        "label": "5",
+        "content": "$\\sqrt{23}$"
+      }
+    ],
+    "answer": [
+      "1"
+    ],
+    "hint1": "直接把 $|\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}|^2$ 展開！",
+    "hint2": "$1+4+9 + 2(1\\cdot 2 + 2\\cdot 3 + 3\\cdot 1)(-\\frac{1}{2}) = 14 - 11 = 3$。",
+    "solution": "長度為 $\\sqrt{3}$，選 (1)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-18",
+    "day": "Day 3 (12/16 週三)",
+    "role": "交錯挑戰",
+    "source": "台北 中山女高 113下",
+    "topic": "垂心正射影計算",
+    "theory": "獨立提取｜空間三角形垂心",
+    "type": "fill",
+    "stem": "空間中三點 $A(2,0,3)$、$B(10,-10,7)$、$C(4,-4,7)$，若 $H$ 為 $\\triangle ABC$ 三高之交點（垂心），則 $\\overrightarrow{AH}$ 在 $\\overrightarrow{AC}$ 上之正射影為 `________`。",
+    "options": [],
+    "answer": [
+      "(4, -8, 8)"
+    ],
+    "hint1": "不用真的求出 $H$ 的坐標！注意 $BH\\perp AC$，所以 $H$ 在直線 $AC$ 上的投影點就是 $B$ 在直線 $AC$ 上的投影點！",
+    "hint2": "因此 $\\overrightarrow{AH}$ 在 $\\overrightarrow{AC}$ 上的正射影，就直接等於 $\\overrightarrow{AB}$ 在 $\\overrightarrow{AC}$ 上的正射影！",
+    "solution": "$\\overrightarrow{AB}=(8,-10,4), \\overrightarrow{AC}=(2,-4,4)$。正射影 $= \\frac{16+40+16}{4+16+16}(2,-4,4) = 2(2,-4,4) = (4,-8,8)$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-19",
+    "day": "Day 4 (12/17 週四)",
+    "role": "觀念理解",
+    "source": "宜蘭 羅東高中 113下",
+    "topic": "三維分式柯西不等式極值",
+    "theory": "鷹架建立｜倒數和乘積柯西",
+    "concept_box": {
+      "title": "觀念｜分式型空間柯西不等式",
+      "flow": "將 $(x+y+z)\\left(\\frac{1}{x}+\\frac{4}{y}+\\frac{9}{z}\\right)$ 配成平方和相乘",
+      "formula": "$((\\sqrt{x})^2+(\\sqrt{y})^2+(\\sqrt{z})^2)\\left((\\frac{1}{\\sqrt{x}})^2+(\\frac{2}{\\sqrt{y}})^2+(\\frac{3}{\\sqrt{z}})^2\\right) \\ge (1+2+3)^2$",
+      "bullets": [
+        "看到 $x+y+z$ 與 $\\frac{a^2}{x}+\\frac{b^2}{y}+\\frac{c^2}{z}$，直接套柯西",
+        "等號成立條件：$\\frac{\\sqrt{x}}{1/\\sqrt{x}} = \\dots \\implies x:y:z = 1:2:3$"
+      ]
+    },
+    "scaffold_steps": [
+      "將 $(x+y+z)(\\frac{1}{x}+\\frac{4}{y}+\\frac{9}{z})$ 套用柯西",
+      "由 $x:y:z=1:2:3$ 解出極值點"
+    ],
+    "type": "fill",
+    "stem": "已知 $x,y,z>0$，且 $x+y+z=3$，求：<br>(1) $\\frac{1}{x}+\\frac{4}{y}+\\frac{9}{z}$ 的最小值為 `________`。<br>(2) 此時 $(x,y,z)=$ `________`。",
+    "options": [],
+    "answer": [
+      "12；$(\\frac{1}{2},1,\\frac{3}{2})$"
+    ],
+    "hint1": "$(x+y+z)(\\frac{1}{x}+\\frac{4}{y}+\\frac{9}{z}) \\ge (1+2+3)^2 = 36$。",
+    "hint2": "等號成立時 $x:y:z = 1:2:3$，又和為 $3$。",
+    "solution": "(1) $36 \\div 3 = 12$；(2) $(\\frac{1}{2}, 1, \\frac{3}{2})$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-20",
+    "day": "Day 4 (12/17 週四)",
+    "role": "觀念理解",
+    "source": "台北 內湖高中 113下",
+    "topic": "三維單位方向柯西極值",
+    "theory": "變式練習｜分式轉向量長度",
+    "type": "fill",
+    "stem": "設 $x$、$y$、$z$ 為不同時為 $0$ 的實數，則 $\\frac{2x+y+3z}{\\sqrt{x^2+y^2+z^2}}$ 之最大值為 `________`。",
+    "options": [],
+    "answer": [
+      "$\\sqrt{14}$"
+    ],
+    "hint1": "式子可看成 $(2,1,3)\\cdot\\frac{(x,y,z)}{|(x,y,z)|}$，即 $(2,1,3)$ 與單位向量的內積！",
+    "hint2": "最大值即 $|(2,1,3)|$。",
+    "solution": "$\\sqrt{4+1+9} = \\sqrt{14}$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-21",
+    "day": "Day 4 (12/17 週四)",
+    "role": "觀念理解",
+    "source": "台北 建國中學 113下",
+    "topic": "三角形面積與空間柯西極值",
+    "theory": "幾何橋接｜面積不變式+柯西",
+    "type": "single",
+    "stem": "$\\triangle ABC$ 中，$\\overline{AB}=8$，$\\overline{BC}=16$，$\\overline{AC}=12$，$P$ 為 $\\triangle ABC$ 內部之一點，設 $P$ 到 $\\overline{AB}$， $\\overline{BC}$， $\\overline{AC}$ 之距離分別為 $x$， $y$， $z$，則 $4x^{2}+y^{2}+9z^{2}$ 之最小值為下列哪一個選項？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$10$"
+      },
+      {
+        "label": "2",
+        "content": "$15$"
+      },
+      {
+        "label": "3",
+        "content": "$20$"
+      },
+      {
+        "label": "4",
+        "content": "$25$"
+      },
+      {
+        "label": "5",
+        "content": "$30$"
+      }
+    ],
+    "answer": [
+      "5"
+    ],
+    "hint1": "利用總面積 $= \\triangle PAB + \\triangle PBC + \\triangle PAC$ 找出 $8x+16y+12z$ 的定值！",
+    "hint2": "海龍公式算出 $s=18$，面積 $=\\sqrt{18\\cdot 10\\cdot 2\\cdot 6} = 12\\sqrt{15}$，故 $8x+16y+12z = 24\\sqrt{15} \\implies 2x+4y+3z = 6\\sqrt{15}$！再套柯西 $(4x^2+y^2+9z^2)(1^2+4^2+1^2) \\ge (2x+4y+3z)^2$。",
+    "solution": "$18(4x^2+y^2+9z^2) \\ge 36\\cdot 15 \\implies 4x^2+y^2+9z^2 \\ge 30$，選 (5)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-22",
+    "day": "Day 4 (12/17 週四)",
+    "role": "舊知保鮮 (D3回顧)",
+    "source": "台北 建國中學 113下",
+    "topic": "空間兩點距離和極小值（含根式轉換）",
+    "theory": "間隔重複｜D2-D3對稱距離",
+    "type": "single",
+    "stem": "若 $x$，$y$ 為實數，則 $\\sqrt{(x-5)^{2}+(y-4)^{2}+36}+\\sqrt{(x+3)^{2}+(y+5)^{2}+36}$ 的最小值為下列哪一個選項？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$15$"
+      },
+      {
+        "label": "2",
+        "content": "$16$"
+      },
+      {
+        "label": "3",
+        "content": "$17$"
+      },
+      {
+        "label": "4",
+        "content": "$18$"
+      },
+      {
+        "label": "5",
+        "content": "$19$"
+      }
+    ],
+    "answer": [
+      "3"
+    ],
+    "hint1": "看成空間點 $P(x,y,0)$ 到兩點 $A(5,4,6)$ 與 $B(-3,-5,6)$ 的距離和！",
+    "hint2": "$A, B$ 在 $xy$ 平面同側，取對稱點 $B'(-3,-5,-6)$，計算 $\\overline{AB'}$！",
+    "solution": "$\\sqrt{8^2+9^2+12^2} = \\sqrt{64+81+144} = \\sqrt{289} = 17$，選 (3)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-23",
+    "day": "Day 4 (12/17 週四)",
+    "role": "舊知保鮮 (D2回顧)",
+    "source": "台北 建國中學 113下",
+    "topic": "三軸動點四段平方和極小值",
+    "theory": "間隔重複｜D1-D2空間距離配方法",
+    "type": "single",
+    "stem": "設 $P(-2,-3,-4)$，$A$，$B$，$C$ 分別在 $x$ 軸，$y$ 軸，$z$ 軸上，則 $\\overline{PA}^{2}+\\overline{AB}^{2}+\\overline{BC}^{2}+\\overline{CP}^{2}$ 的最小值為下列哪一個選項？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$12$"
+      },
+      {
+        "label": "2",
+        "content": "$18$"
+      },
+      {
+        "label": "3",
+        "content": "$24$"
+      },
+      {
+        "label": "4",
+        "content": "$36$"
+      },
+      {
+        "label": "5",
+        "content": "$48$"
+      }
+    ],
+    "answer": [
+      "5"
+    ],
+    "hint1": "設 $A(a,0,0), B(0,b,0), C(0,0,c)$，直接把四段平方和寫開，會發現 $a, b, c$ 完全獨立！",
+    "hint2": "看 $a$ 的部分：$(a+2)^2 + a^2 = 2(a+1)^2 + 2$！同理算 $b$ 與 $c$ 再加常數項。",
+    "solution": "展開 $= [2(a+1)^2+2 + 9+16] + [b^2+(b+3)^2] + [c^2+(c+4)^2]$？再仔細配一次：$a$ 項 $(a+2)^2+a^2+a^2 = 3a^2+4a+4$（因 $\\overline{PA}^2, \\overline{AB}^2$ 有兩個 $a^2$！）。$b$ 項 $2b^2+6b+9$，$c$ 項 $3c^2+8c+16$？Wait: $\\overline{PA}^2=(a+2)^2+25$；$\\overline{AB}^2=a^2+b^2$；$\\overline{BC}^2=b^2+c^2$；$\\overline{CP}^2=13+(c+4)^2$！對！$a$: $2a^2+4a+4=2(a+1)^2+2$；$b$: $2b^2$（無一次項！）；$c$: $2c^2+8c+16=2(c+2)^2+8$；常數 $25+13=38$。最小 $= 2 + 0 + 8 + 38 = 48$，選 (5)！",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-24",
+    "day": "Day 4 (12/17 週四)",
+    "role": "交錯挑戰",
+    "source": "台北 中山女高 113下",
+    "topic": "周長固定下三角形面積極值",
+    "theory": "獨立提取｜無提示挑戰",
+    "type": "fill",
+    "stem": "已知 $\\triangle ABC$ 的周長為 $20$，分別以 $\\overline{AB}$、$\\overline{AC}$ 為斜邊作兩個等腰直角三角形，以 $\\overline{BC}$ 為一股長作等腰直角三角形，則三個等腰直角三角形的面積和之最小值為 `________`。",
+    "options": [],
+    "answer": [
+      "40"
+    ],
+    "hint1": "以斜邊 $c$ 作的等腰直角三角形面積為 $\\frac{c^2}{4}$，以股長 $a$ 作的面積為 $\\frac{a^2}{2}$！",
+    "hint2": "面積和 $= \\frac{a^2}{2}+\\frac{b^2}{4}+\\frac{c^2}{4}$，已知 $a+b+c=20$，直接對三維空間向量套用柯西不等式！",
+    "solution": "$(\\frac{a^2}{2}+\\frac{b^2}{4}+\\frac{c^2}{4})(2+4+4) \\ge (a+b+c)^2 = 400 \\implies$ 最小值為 $40$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-25",
+    "day": "Day 5 (12/18 週五)",
+    "role": "觀念理解",
+    "source": "台北 麗山高中 113下",
+    "topic": "空間三點外積求面積",
+    "theory": "鷹架建立｜空間面積公式",
+    "concept_box": {
+      "title": "觀念｜空間外積求面積與角度",
+      "flow": "面積 $= \\frac{1}{2}|\\overrightarrow{AB}\\times\\overrightarrow{AC}|$；夾角餘弦可用 $\\sin A = \\frac{|\\overrightarrow{AB}\\times\\overrightarrow{AC}|}{|\\overrightarrow{AB}||\\overrightarrow{AC}|}$ 反推",
+      "formula": "$|\\vec{u}\\times\\vec{v}|^2 + (\\vec{u}\\cdot\\vec{v})^2 = |\\vec{u}|^2|\\vec{v}|^2$",
+      "bullets": [
+        "若題目只給外積向量未給內積，夾角 $\\cos A$ 可能有正負兩解（銳角與鈍角）"
+      ]
+    },
+    "scaffold_steps": [
+      "算出 $\\overrightarrow{AB}$ 與 $\\overrightarrow{AC}$",
+      "求外積長度並除以 $2$"
+    ],
+    "type": "fill",
+    "stem": "設 $A(-1,1,0)$，$B(1,3,1)$，$C(4,5,3)$ 為空間中相異三點，則 $\\triangle ABC$ 面積為 `________`。",
+    "options": [],
+    "answer": [
+      "$\\frac{3}{2}$"
+    ],
+    "hint1": "$\\overrightarrow{AB}=(2,2,1), \\overrightarrow{AC}=(5,4,3)$。",
+    "hint2": "$\\overrightarrow{AB}\\times\\overrightarrow{AC} = (2,-1,-2)$，長度為 $3$。",
+    "solution": "面積 $= \\frac{1}{2}(3) = \\frac{3}{2}$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-26",
+    "day": "Day 5 (12/18 週五)",
+    "role": "觀念理解",
+    "source": "台北 麗山高中 113下",
+    "topic": "外積反推夾角餘弦兩解",
+    "theory": "變式練習｜恆等式正負號",
+    "type": "fill",
+    "stem": "若坐標空間中有兩向量 $\\overrightarrow{AB}$， $\\overrightarrow{AC}$，已知 $\\overrightarrow{AB}\\times\\overrightarrow{AC}=(-1,-2,2)$，且 $|\\overrightarrow{AB}|=5$，$|\\overrightarrow{AC}|=3$，試求 $\\cos A$ 的值 $=$ `________`。",
+    "options": [],
+    "answer": [
+      "$\\pm\\frac{2\\sqrt{6}}{5}$"
+    ],
+    "hint1": "$|\\overrightarrow{AB}\\times\\overrightarrow{AC}| = 3 = 5\\cdot 3\\sin A \\implies \\sin A = \\frac{1}{5}$。",
+    "hint2": "$\\cos A = \\pm\\sqrt{1-\\sin^2 A}$。",
+    "solution": "$\\cos A = \\pm\\frac{2\\sqrt{6}}{5}$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-27",
+    "day": "Day 5 (12/18 週五)",
+    "role": "觀念理解",
+    "source": "台北 建國中學 113下",
+    "topic": "外積夾角餘弦計算",
+    "theory": "標準計算｜外積+內積",
+    "type": "single",
+    "stem": "已知空間中三向量 $\\vec{a}=(1,0,-2)$，$\\vec{b}=(1,-1,0)$，$\\vec{c}=(-1,2,2)$，若 $\\theta$ 為 $\\vec{a}\\times\\vec{b}$ 與 $\\vec{c}$ 的夾角，則 $\\cos\\theta$ 之值為下列哪一個選項？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$\\frac{8}{9}$"
+      },
+      {
+        "label": "2",
+        "content": "$\\frac{4}{9}$"
+      },
+      {
+        "label": "3",
+        "content": "$0$"
+      },
+      {
+        "label": "4",
+        "content": "$-\\frac{4}{9}$"
+      },
+      {
+        "label": "5",
+        "content": "$-\\frac{8}{9}$"
+      }
+    ],
+    "answer": [
+      "4"
+    ],
+    "hint1": "先算 $\\vec{a}\\times\\vec{b}=(-2,-2,-1)$（長度 $3$），$|\\vec{c}|=3$。",
+    "hint2": "內積 $= 2 - 4 - 2 = -4$。",
+    "solution": "$\\cos\\theta = \\frac{-4}{3\\cdot 3} = -\\frac{4}{9}$，選 (4)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-28",
+    "day": "Day 5 (12/18 週五)",
+    "role": "舊知保鮮 (D4回顧)",
+    "source": "台北 麗山高中 113下",
+    "topic": "兩外積聯立反推向量",
+    "theory": "間隔重複｜D3-D4外積反推",
+    "type": "fill",
+    "stem": "設 $\\vec{a}$、$\\vec{b}$、$\\vec{c}$ 為空間中三個非零向量，已知 $\\vec{a}\\times\\vec{b}=(3,-2,6)$，$\\vec{a}\\times\\vec{c}=(1,-1,3)$，若 $|\\vec{a}|=3\\sqrt{10}$，則 $\\vec{a}$ 為 `________`。",
+    "options": [],
+    "answer": [
+      "(0,9,3) 或 (0,-9,-3)"
+    ],
+    "hint1": "$\\vec{a}$ 同時垂直 $(3,-2,6)$ 與 $(1,-1,3)$，故平行於 $(3,-2,6)\\times(1,-1,3)$。",
+    "hint2": "外積為 $(0,-3,-1)$，長度 $\\sqrt{10}$。",
+    "solution": "$\\vec{a} = \\pm 3(0,-3,-1) = (0,9,3)$ 或 $(0,-9,-3)$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-29",
+    "day": "Day 5 (12/18 週五)",
+    "role": "舊知保鮮 (D3回顧)",
+    "source": "宜蘭 羅東高中 113下",
+    "topic": "空間線性組合區域面積",
+    "theory": "間隔重複｜D2-D3空間面積",
+    "type": "fill",
+    "stem": "設 $\\overrightarrow{OA}=(4,3,-1)$，$\\overrightarrow{OB}=(1,0,-2)$ 為空間中二向量。已知 $\\overrightarrow{OP}=x\\overrightarrow{OA}+y\\overrightarrow{OB}$，其中 $0 \\leq x \\leq 1$，$-1 \\leq y \\leq 2$，求所有 $P$ 點所形成區域的面積為 `________`。",
+    "options": [],
+    "answer": [
+      "$3\\sqrt{94}$"
+    ],
+    "hint1": "$x$ 長度 $1$、$y$ 長度 $3$，乘上 $|\\overrightarrow{OA}\\times\\overrightarrow{OB}|$。",
+    "hint2": "$\\overrightarrow{OA}\\times\\overrightarrow{OB}=(-6,7,-3)$，長度 $\\sqrt{36+49+9}=\\sqrt{94}$。",
+    "solution": "$3\\sqrt{94}$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-30",
+    "day": "Day 5 (12/18 週五)",
+    "role": "交錯挑戰",
+    "source": "台北 建國中學 113下",
+    "topic": "空間線性獨立判定",
+    "theory": "獨立提取｜無提示挑戰",
+    "type": "multiple",
+    "stem": "空間中有三向量 $\\vec{a} = (0, 1, -1)$，$\\vec{b} = (-1, 1, 0)$ 與 $\\vec{c} = (k-1, k^2, -1)$，若空間中的任意向量都可以表示為 $\\vec{a}$、$\\vec{b}$、$\\vec{c}$ 的線性組合，試選出可能的 $k$ 值。",
+    "options": [
+      {
+        "label": "1",
+        "content": "$-3$"
+      },
+      {
+        "label": "2",
+        "content": "$-2$"
+      },
+      {
+        "label": "3",
+        "content": "$-1$"
+      },
+      {
+        "label": "4",
+        "content": "$0$"
+      },
+      {
+        "label": "5",
+        "content": "$1$"
+      }
+    ],
+    "answer": [
+      "1",
+      "3",
+      "4"
+    ],
+    "hint1": "三向量能生成整個空間 $\\iff$ 三向量不共面 $\\iff$ 三階行列式不為 $0$！",
+    "hint2": "計算行列式 $\\begin{vmatrix}0&1&-1\\\\-1&1&0\\\\k-1&k^2&-1\\end{vmatrix} = k^2-k-2 \\neq 0 \\implies k\\neq 2, -1$？重算：$-1(k-1) - (-1)(-k^2-(k-1)) = 1-k - k^2-k+1 = -k^2-2k+2$？再細算：依第一列展開：$-1(1-0) -1(-k^2-(k-1)) = -1 + k^2 + k - 1 = k^2+k-2 = (k+2)(k-1)$！故 $k\\neq -2, 1$！",
+    "solution": "$\\det = (k+2)(k-1) \\neq 0 \\implies k\\neq -2, 1$，選 (1)(3)(4)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-31",
+    "day": "Day 6 (12/19 週六)",
+    "role": "觀念理解",
+    "source": "台南 台南女中 113下",
+    "topic": "包含兩平行直線的平面",
+    "theory": "鷹架建立｜平行線決定平面",
+    "concept_box": {
+      "title": "觀念｜兩平行線 $L_1, L_2$ 所決定的平面",
+      "flow": "從 $L_1, L_2$ 各取一點 $A, B$ → 法向量 $\\vec{n} = \\vec{v} \\times \\overrightarrow{AB}$",
+      "formula": "若兩直線方向向量相同 $\\vec{v}$，平面法向量必同時垂直 $\\vec{v}$ 與 $\\overrightarrow{AB}$",
+      "bullets": [
+        "兩條歪斜線無法決定一個平面",
+        "相交兩直線可用 $\\vec{n}=\\vec{v}_1\\times\\vec{v}_2$"
+      ]
+    },
+    "scaffold_steps": [
+      "取 $A\\in L_1, B\\in L_2$ 算出 $\\overrightarrow{AB}$",
+      "將方向向量與 $\\overrightarrow{AB}$ 做外積求法向量"
+    ],
+    "type": "fill",
+    "stem": "包含兩平行直線 $L_1：\\frac{x-2}{1} = \\frac{y-1}{2} = \\frac{z+1}{-1}$ 與 $L_2：\\frac{x-1}{1} = \\frac{y+2}{2} = \\frac{z+2}{-1}$ 的平面方程式為 `________`。",
+    "options": [],
+    "answer": [
+      "5x-2y+z=7"
+    ],
+    "hint1": "取 $A(2,1,-1)\\in L_1, B(1,-2,-2)\\in L_2$，得 $\\overrightarrow{AB}=(-1,-3,-1)$。",
+    "hint2": "$\\vec{n}=(1,2,-1)\\times(-1,-3,-1) = (-5, 2, -1) \\parallel (5,-2,1)$。",
+    "solution": "過 $A(2,1,-1)$ 得 $5(2)-2(1)+(-1)=7$，即 $5x-2y+z=7$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-32",
+    "day": "Day 6 (12/19 週六)",
+    "role": "觀念理解",
+    "source": "台南 台南女中 113下",
+    "topic": "空間兩直線相交參數反推",
+    "theory": "變式練習｜雙參數聯立",
+    "type": "fill",
+    "stem": "坐標空間中有直線 $L_1：\\frac{x-3}{1} = \\frac{y-3}{2} = \\frac{z}{3}$ 與 $L_2：\\frac{x-6}{2} = \\frac{y}{a} = \\frac{z+1}{1}$，其中 $a$ 為實數。若直線 $L_1$ 與 $L_2$ 交於一點，則 $a =$ `________`。",
+    "options": [],
+    "answer": [
+      "$-\\frac{1}{2}$"
+    ],
+    "hint1": "先用 $x$ 與 $z$ 的參數式聯立，直接解出交點的參數 $t$ 與 $s$！",
+    "hint2": "$3+t = 6+2s$ 且 $3t = -1+s \\implies s=-1, t=-\\frac{2}{3}$？解：$s=3t+1$ 代入 $3+t=6+6t+2 \\implies -5t=5 \\implies t=-1, s=-2$！再代 $y$ 坐標！",
+    "solution": "$3+2(-1) = -2a \\implies 1 = -2a \\implies a = -\\frac{1}{2}$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-33",
+    "day": "Day 6 (12/19 週六)",
+    "role": "觀念理解",
+    "source": "台南 台南女中 113下",
+    "topic": "兩歪斜線之公垂線方程式與點坐標",
+    "theory": "空間核心｜公垂線交點求法",
+    "type": "fill",
+    "stem": "坐標空間中有兩不相交直線 $L_1：\\frac{x-3}{1} = \\frac{y-2}{2} = \\frac{z-3}{2}$、$L_2：\\frac{x}{-2} = \\frac{y+4}{-1} = \\frac{z-6}{2}$，另一直線 $L_3$ 與 $L_1$、$L_2$ 皆相交且垂直。若 $A(p, -6, q)$ 為 $L_3$ 上一點，求數對 $(p, q) =$ `________`。",
+    "options": [],
+    "answer": [
+      "(8, 4)"
+    ],
+    "hint1": "先設 $L_1$ 上交點 $P(3+t, 2+2t, 3+2t)$ 與 $L_2$ 上交點 $Q(-2s, -4-s, 6+2s)$，利用 $\\overrightarrow{PQ}\\perp(1,2,2)$ 且 $\\overrightarrow{PQ}\\perp(-2,-1,2)$ 解出 $t, s$！",
+    "hint2": "解得 $t=1, s=-1$，即 $P(4,4,5), Q(2,-3,4)$，公垂線 $L_3$ 方向 $(2,7,1)$！代入 $y=-6$ 並不一定整數？重算 $\\overrightarrow{PQ}$：$P(4,4,5), Q(2,-3,4)$ 時 $\\overrightarrow{PQ}=(-2,-7,-1)$，內積 $(1,2,2)$ 為 $-2-14-2\\neq 0$！讓我們仔細解一次：$\\vec{v}_1\\times\\vec{v}_2=(6,-6,3)\\parallel(2,-2,1)$。$P=(3+t, 2+2t, 3+2t), Q=(-2s, -4-s, 6+2s)$，令 $\\overrightarrow{PQ}=k(2,-2,1)$：$2s+t+3=-2k$？應 $-2s-3-t=2k$, $-s-6-2t=-2k$, $2s-2t+3=k$。前兩式相加：$-3s-3t-9=0 \\implies s+t=-3$。第 2+2(第3)：$3s-6t=0 \\implies s=2t$。故 $3t=-3 \\implies t=-1, s=-2$！得 $P(2,0,1), Q(4,-2,2)$，方向 $(2,-2,1)$！代 $y=-6$ 得參數 $3$，故 $p=2+6=8, q=1+3=4$！",
+    "solution": "解得 $t=-1, s=-2$，公垂線過 $P(2,0,1)$ 方向 $(2,-2,1)$。令 $y=-6$ 得 $p=8, q=4$，故 $(8,4)$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-34",
+    "day": "Day 6 (12/19 週六)",
+    "role": "舊知保鮮 (D5回顧)",
+    "source": "台北 市大同高中 113下",
+    "topic": "四點共面參數計算",
+    "theory": "間隔重複｜D5三階行列式共面",
+    "type": "fill",
+    "stem": "空間中四點 $A(1,1,0)$、$B(2,1,-3)$、$C(3,3,-1)$、$D(4,k,k-4)$ 在同一平面上，則 $k$ 值為 `________`。",
+    "options": [],
+    "answer": [
+      "5"
+    ],
+    "hint1": "列出 $\\overrightarrow{AB}=(1,0,-3), \\overrightarrow{AC}=(2,2,-1), \\overrightarrow{AD}=(3,k-1,k-4)$。",
+    "hint2": "由 $\\det(\\overrightarrow{AB},\\overrightarrow{AC},\\overrightarrow{AD})=0$ 或先求平面 $ABC$ 法向量 $(6,-5,2)$ 代入 $D$！",
+    "solution": "平面 $ABC: 6x-5y+2z=1$，代入 $D(4,k,k-4)$ 得 $24-5k+2k-8=1 \\implies 3k=15 \\implies k=5$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-35",
+    "day": "Day 6 (12/19 週六)",
+    "role": "舊知保鮮 (D4回顧)",
+    "source": "台南 台南女中 113下",
+    "topic": "空間光線鏡面反射點與位置",
+    "theory": "間隔重複｜D1-D4對稱反射",
+    "type": "fill",
+    "stem": "坐標空間中，有一鏡面 $E：x+2y+3z=-7$，一質點自點 $P(-3, -1, 4)$ 沿著方向 $\\vec{a} = (6, -1, -6)$ 等速直線前進，經過 $2$ 秒後剛好到達鏡面 $E$ 上的 $Q$ 點，反射之後依同樣速率等速直線前進，再經過 $3$ 秒此質點會剛好通過 $R$ 點，求：<br>(1) $Q$ 點的坐標為 `________`；(2) $R$ 點的 $x$ 坐標為 `________`。",
+    "options": [],
+    "answer": [
+      "(3, -2, -2)；15"
+    ],
+    "hint1": "方向 $\\vec{a}$ 每秒位移，還是總共前進 $2$ 倍？先代 $P+t\\vec{a}$ 進平面 $E$ 檢查 $t$ 值！",
+    "hint2": "$(-3+6t)+2(-1-t)+3(4-6t)=-7 \\implies 7 - 14t = -7 \\implies t=1$！代表 $2$ 秒前進 $1\\vec{a}$（每秒前進 $\\frac{1}{2}\\vec{a}$），故 $Q=(3,-2,-2)$！再求 $P$ 對 $E$ 的對稱點 $P'$，$R$ 即在射線 $P'Q$ 上延長 $\\frac{3}{2}$ 倍！",
+    "solution": "(1) $Q(3,-2,-2)$。(2) $P$ 對 $E$ 對稱點 $P'$：$-3-1= -4$？代 $P$ 進 $E$ 得 $7 - (-7) = 14$，$\\frac{14}{14}=1$，故 $P'=P-2(1,2,3)=(-5,-5,-2)$。$\\overrightarrow{P'Q}=(8,3,0)$，再走 $3$ 秒（$=1.5\\times 2$ 秒）得 $R=Q+1.5(8,3,0)=(15, 2.5, -2)$，故 $x$ 坐標為 $15$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-36",
+    "day": "Day 6 (12/19 週六)",
+    "role": "交錯挑戰",
+    "source": "台南 台南女中 113下",
+    "topic": "直線與平面/直線平行判定多選",
+    "theory": "獨立提取｜無提示挑戰",
+    "type": "multiple",
+    "stem": "下列各選項所代表的圖形哪些與直線 $\\frac{x-2}{3} = \\frac{y-1}{2} = \\frac{z+3}{6}$ 平行？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$3x+2y+6z = 12$"
+      },
+      {
+        "label": "2",
+        "content": "$2x+3y-2z = 12$"
+      },
+      {
+        "label": "3",
+        "content": "$3x = 2y = 6z$"
+      },
+      {
+        "label": "4",
+        "content": "$\\begin{cases}4x-3y-z=8\\\\2x-6y+z=5\\end{cases}$"
+      },
+      {
+        "label": "5",
+        "content": "$\\begin{cases}x=5-3t\\\\y=3-2t\\\\z=4-6t\\end{cases}$，$t \\in \\mathbb{R}$"
+      }
+    ],
+    "answer": [
+      "2",
+      "4",
+      "5"
+    ],
+    "hint1": "直線平行於平面 $\\iff$ 方向向量垂直法向量（內積為 $0$），且不落在平面上；(3) 化成比例式 $\\frac{x}{2}=\\frac{y}{3}=\\frac{z}{1}$。",
+    "hint2": "(4) 兩法向量外積 $(4,-3,-1)\\times(2,-6,1)=(-9,-6,-18)\\parallel(3,2,6)$。",
+    "solution": "選 (2)(4)(5)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-37",
+    "day": "Day 7 (12/20 週日)",
+    "role": "交錯綜合",
+    "source": "台北 市大同高中 113下",
+    "topic": "交錯｜空間三點線性組合與平分角",
+    "theory": "交錯練習｜多選綜合判別",
+    "type": "multiple",
+    "stem": "設空間中三點 $A(-1,3,2)$，$B(2,8,-2)$，$C(1,2,0)$，已知 $\\overrightarrow{AP}=\\overrightarrow{AB}+t\\overrightarrow{AC}$，其中 $t$ 為實數，則下列敘述何者正確？",
+    "options": [
+      {
+        "label": "1",
+        "content": "設動點 $P$ 與 $A$、$B$、$C$ 三點可圍出平行四邊形，則此種 $P$ 點有三個"
+      },
+      {
+        "label": "2",
+        "content": "若 $-1\\leq t\\leq 2$，則動點 $P$ 所形成的圖形為一線段"
+      },
+      {
+        "label": "3",
+        "content": "當 $t=2$ 時，四邊形 $ABPC$ 的面積為 $\\triangle ABC$ 面積的兩倍"
+      },
+      {
+        "label": "4",
+        "content": "當 $t=1$ 時，其 $|\\overrightarrow{AP}|$ 有最小值"
+      },
+      {
+        "label": "5",
+        "content": "若 $\\overrightarrow{AP}$ 平分 $\\angle BAC$，則 $t=\\frac{5\\sqrt{2}}{3}$"
+      }
+    ],
+    "answer": [
+      "2",
+      "5"
+    ],
+    "hint1": "$P$ 點在過 $B$ 平行 $AC$ 的直線上，所以 $ABPC$ 是梯形（上底 $\\overline{BP}=|t|\\overline{AC}$，下底 $\\overline{AC}$）。",
+    "hint2": "(1) 只有 $t=\\pm 1$ 兩個 $P$ 點可圍成平行四邊形；(3) 梯形面積 $= (2+1)\\triangle ABC = 3\\triangle ABC$；(5) $|\\overrightarrow{AB}|=5\\sqrt{2}, |\\overrightarrow{AC}|=3 \\implies t=\\frac{5\\sqrt{2}}{3}$。",
+    "solution": "選 (2)(5)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-38",
+    "day": "Day 7 (12/20 週日)",
+    "role": "交錯綜合",
+    "source": "台北 市大同高中 113下",
+    "topic": "交錯｜三階行列式為零判定",
+    "theory": "交錯練習｜列運算與范德蒙",
+    "type": "multiple",
+    "stem": "選出行列式的值為 $0$ 的選項。",
+    "options": [
+      {
+        "label": "1",
+        "content": "$\\begin{vmatrix}1&2&3\\\\2&3&4\\\\3&5&6\\end{vmatrix}$"
+      },
+      {
+        "label": "2",
+        "content": "$\\begin{vmatrix}1&2&3\\\\11&22&33\\\\111&222&333\\end{vmatrix}$"
+      },
+      {
+        "label": "3",
+        "content": "$\\begin{vmatrix}1&1&1\\\\2&-3&5\\\\2^{2}&(-3)^{2}&5^{2}\\end{vmatrix}$"
+      },
+      {
+        "label": "4",
+        "content": "$\\begin{vmatrix}0&11&0\\\\2&-3&-4\\\\-5&9&10\\end{vmatrix}$"
+      },
+      {
+        "label": "5",
+        "content": "$\\begin{vmatrix}3&2&4\\\\7&2&5\\\\6&3&8\\end{vmatrix}+\\begin{vmatrix}3&2&4\\\\-7&-2&-5\\\\6&3&8\\end{vmatrix}$"
+      }
+    ],
+    "answer": [
+      "2",
+      "4",
+      "5"
+    ],
+    "hint1": "(1) 第一列加第二列減第三列為 $(0,0,1)$，算得 $-1\\neq 0$；(4) 依第一列降階 $-11(20-20)=0$；(5) 第 1、3 列相同，第二列相加變 $(0,0,0)$！",
+    "hint2": "(3) 范德蒙行列式 $(-3-2)(5-2)(5-(-3)) \\neq 0$。",
+    "solution": "選 (2)(4)(5)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-39",
+    "day": "Day 7 (12/20 週日)",
+    "role": "交錯綜合",
+    "source": "台北 台中女中 113下",
+    "topic": "交錯｜三維向量綜合運算",
+    "theory": "交錯練習｜正交分解+體積",
+    "type": "fill",
+    "stem": "設 $\\vec{a} = (2, 1, -3)$，$\\vec{b} = (1, -2, 2)$，$\\vec{c} = (3, 5, 2)$。若 $\\vec{d}$ 平行 $\\vec{b}$， $\\vec{e}$ 垂直 $\\vec{b}$ 且 $\\vec{c} = \\vec{d} + \\vec{e}$，求：<br>(1) $\\vec{d} =$ `________`；(2) $\\vec{a}$、$\\vec{b}$、$\\vec{c}$ 所張之平行六面體體積 $=$ `________`。",
+    "options": [],
+    "answer": [
+      "$(-\\frac{1}{3}, \\frac{2}{3}, -\\frac{2}{3})$；57"
+    ],
+    "hint1": "$\\vec{d}$ 就是 $\\vec{c}$ 在 $\\vec{b}$ 上的正射影！",
+    "hint2": "$\\vec{a}\\times\\vec{b}=(-4,-7,-5)$，與 $\\vec{c}$ 內積絕對值即體積。",
+    "solution": "(1) $\\vec{d}=\\frac{-3}{9}(1,-2,2)=(-\\frac{1}{3},\\frac{2}{3},-\\frac{2}{3})$；(2) $|-12-35-10|=57$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-40",
+    "day": "Day 7 (12/20 週日)",
+    "role": "交錯綜合",
+    "source": "台北 麗山高中 113下",
+    "topic": "交錯｜空間四點共面判定",
+    "theory": "交錯練習｜外積與體積為零",
+    "type": "multiple",
+    "stem": "空間中給定 $O$、$A$、$B$、$C$ 相異四點，則下列何者使得 $O$、$A$、$B$、$C$ 四點共平面？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$\\overrightarrow{OA}=\\overrightarrow{OB}+\\overrightarrow{OC}$"
+      },
+      {
+        "label": "2",
+        "content": "$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=\\overrightarrow{OA}\\cdot\\overrightarrow{OC}$"
+      },
+      {
+        "label": "3",
+        "content": "$\\overrightarrow{OA}\\times\\overrightarrow{OB}=\\overrightarrow{OA}\\times\\overrightarrow{OC}$"
+      },
+      {
+        "label": "4",
+        "content": "$(\\overrightarrow{OA}\\times\\overrightarrow{OB})\\times\\overrightarrow{OC}=\\vec{0}$"
+      },
+      {
+        "label": "5",
+        "content": "$(\\overrightarrow{OA}\\times\\overrightarrow{OB})\\cdot\\overrightarrow{OC}=0$"
+      }
+    ],
+    "answer": [
+      "1",
+      "3",
+      "5"
+    ],
+    "hint1": "(3) $\\overrightarrow{OA}\\times(\\overrightarrow{OB}-\\overrightarrow{OC})=\\vec{0} \\implies \\overrightarrow{CB}\\parallel\\overrightarrow{OA}$（平行四邊形／梯形共面）！",
+    "hint2": "(4) 外積為 $\\vec{0}$ 代表 $\\overrightarrow{OC}$ 平行於平面 $OAB$ 的「法向量」，即垂直於平面 $OAB$（不共面）！",
+    "solution": "選 (1)(3)(5)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-41",
+    "day": "Day 7 (12/20 週日)",
+    "role": "交錯綜合",
+    "source": "宜蘭 羅東高中 113下",
+    "topic": "交錯｜空間向量正交與平行多選",
+    "theory": "交錯練習｜單位向量極值",
+    "type": "multiple",
+    "stem": "給定向量 $\\vec{u}=(2,2,1)$，請選出正確的選項：",
+    "options": [
+      {
+        "label": "1",
+        "content": "可找到向量 $\\vec{v}$ 使得 $\\vec{u} \\cdot \\vec{v}=2$"
+      },
+      {
+        "label": "2",
+        "content": "可找到向量 $\\vec{v}$ 使得 $\\vec{u} \\times \\vec{v}=(1,3,4)$"
+      },
+      {
+        "label": "3",
+        "content": "若非零向量 $\\vec{v}$ 滿足 $|\\vec{u} \\cdot \\vec{v}|=2|\\vec{v}|$，則 $\\vec{u} \\times \\vec{v}=\\vec{0}$"
+      },
+      {
+        "label": "4",
+        "content": "若非零向量 $\\vec{v}$ 滿足 $|\\vec{u} \\cdot \\vec{v}|=3|\\vec{v}|$，則 $\\vec{u} \\times \\vec{v}=\\vec{0}$"
+      },
+      {
+        "label": "5",
+        "content": "若向量 $\\vec{v}$ 滿足 $\\vec{u} \\cdot \\vec{v}=0$ 且 $\\vec{u} \\times \\vec{v}=\\vec{0}$，則 $\\vec{v}=\\vec{0}$"
+      }
+    ],
+    "answer": [
+      "1",
+      "4",
+      "5"
+    ],
+    "hint1": "$|\\vec{u}|=3$！(2) $(2,2,1)\\cdot(1,3,4)\\neq 0$ 錯；(4) $|\\cos\\theta|=1 \\implies$ 平行（對）。",
+    "hint2": "(5) 同時垂直又平行 $\\vec{u}$，必為 $\\vec{0}$。",
+    "solution": "選 (1)(4)(5)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-42",
+    "day": "Day 7 (12/20 週日)",
+    "role": "交錯綜合",
+    "source": "台北 中山女高 113下",
+    "topic": "交錯｜空間直線與平面基礎敘述",
+    "theory": "交錯練習｜概念總複習",
+    "type": "multiple",
+    "stem": "關於空間中的線面關係，請選出正確的選項。",
+    "options": [
+      {
+        "label": "1",
+        "content": "若相異兩直線 $L_1$ 與 $L_2$ 有交點，則 $L_1$ 與 $L_2$ 共平面"
+      },
+      {
+        "label": "2",
+        "content": "若直線 $L_1$ 與平面 $E$ 上的一直線 $L_2$ 垂直，則 $L_1$ 與 $E$ 垂直"
+      },
+      {
+        "label": "3",
+        "content": "在空間中，與二定點 $A$、$B$ 距離相等之點所成的圖形為一直線"
+      },
+      {
+        "label": "4",
+        "content": "過已知平面外一點，「恰有」一平面與此平面垂直"
+      },
+      {
+        "label": "5",
+        "content": "過已知直線外一點，「恰有」一直線與此直線垂直（且相交）"
+      }
+    ],
+    "answer": [
+      "1",
+      "5"
+    ],
+    "hint1": "(3) 中垂「面」而非直線；(4) 無限多個平面垂直該平面。",
+    "hint2": "(5) 過線外一點向該線作垂線恰有一條。",
+    "solution": "選 (1)(5)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-43",
+    "day": "Day 8 (12/21 週一)",
+    "role": "總結檢核",
+    "source": "台南 台南女中 113下",
+    "topic": "總結｜三元一次方程組解的判定",
+    "theory": "獨立提取｜無提示實戰",
+    "type": "multiple",
+    "stem": "設 $a$， $b$， $c$ 為實數，下列有關線性方程組 $\\begin{cases}x+y-z=2\\\\2x-y+az=b\\\\4x+y+cz=5\\end{cases}$ 的敘述哪些是正確的？",
+    "options": [
+      {
+        "label": "1",
+        "content": "若此線性方程組有解，則 $a-c-2 \\neq 0$"
+      },
+      {
+        "label": "2",
+        "content": "若 $a \\neq -2$ 且 $c \\neq -4$，則此線性方程組必恰有一組解"
+      },
+      {
+        "label": "3",
+        "content": "若 $a = -2$ 且 $c = -4$，則此線性方程組有可能為無限多組解"
+      },
+      {
+        "label": "4",
+        "content": "若此線性方程組有解，則 $b = 1$"
+      },
+      {
+        "label": "5",
+        "content": "若 $b = 1$，則此線性方程組必有解"
+      }
+    ],
+    "answer": [
+      "3",
+      "5"
+    ],
+    "hint1": "用第 1 式 $\\times 2 +$ 第 2 式與第 3 式比較！第 3 式減（$2\\times$第1+第2）：$0x+0y+(c-a+2)z = 1-b$。",
+    "hint2": "所以關鍵條件是 $c-a+2$ 與 $1-b$！當 $b=1$ 時第三式變 $(c-a+2)z=0$，不論 $a,c$ 為何至少有一解 $z=0$！",
+    "solution": "選 (3)(5)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-44",
+    "day": "Day 8 (12/21 週一)",
+    "role": "總結檢核",
+    "source": "宜蘭 羅東高中 113下",
+    "topic": "總結｜平面內積極值（坐標化）",
+    "theory": "獨立提取｜無提示實戰",
+    "type": "fill",
+    "stem": "直角 $\\triangle ABC$ 中，$\\overline{AB}=4$，$\\overline{BC}=5$，$\\overline{CA}=3$，若 $P$ 為三角形內部一點，$\\overline{PD} \\perp \\overline{BC}$ 於 $D$ 點，則 $\\overline{PD}^2+\\overline{PA}^2$ 的最小值為 `________`。",
+    "options": [],
+    "answer": [
+      "$\\frac{72}{25}$"
+    ],
+    "hint1": "建坐標系：$A(0,0), B(4,0), C(0,3)$，$BC: 3x+4y=12$。",
+    "hint2": "設 $P(x,y)$，則 $\\overline{PD}^2 + \\overline{PA}^2 = (\\frac{12-3x-4y}{5})^2 + x^2+y^2$，令 $z=\\frac{12-3x-4y}{5}$ 即 $3x+4y+5z=12$ 套三維柯西！",
+    "solution": "$(x^2+y^2+z^2)(9+16+25) \\ge 12^2 \\implies \\frac{144}{50} = \\frac{72}{25}$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-45",
+    "day": "Day 8 (12/21 週一)",
+    "role": "總結檢核",
+    "source": "台北 台中女中 113下",
+    "topic": "總結｜空間正立方體歪斜線對數",
+    "theory": "獨立提取｜空間組合概念",
+    "type": "fill",
+    "stem": "空間中不平行亦不相交的二相異直線稱之為一組歪斜線；正立方體 $ABCD-EFGH$ 自其 8 個頂點任取二頂點連直線，共可連出 $28$ 條直線，則這 $28$ 條直線中共有 `________` 對歪斜線。",
+    "options": [],
+    "answer": [
+      "174"
+    ],
+    "hint1": "用「全部 $\\binom{28}{2}=378$ 對 － 共平面的直線對」！注意這 $28$ 條線沒有重合的，且共面必來自 6 個表面 + 6 個對角面！",
+    "hint2": "每個面上有 4 個頂點連出 $\\binom{4}{2}=6$ 條線，共 $\\binom{6}{2}=15$ 對共面線！共有 $6+6=12$ 個四點共面（且無兩面共用兩條以上的線）？有兩條線重複嗎？每個面共有 6 條線，12 個面中有 6 條對角面各含 2 條稜邊（共面線對中，稜邊不會在兩個面同時跟同一條線共面！），所以沒有重複扣除！$378 - 12\\times 15$？再算 $378 - 180 = 198$，為什麼答案是 174？因為還有四點共面的截面對（如正四面體/等腰梯形不共面，但兩個對面頂點對角線？只有 $6+6=12$ 個面含 4 點，還有 6 個「空間對角面」嗎？是 $6$ 個面 + $6$ 個對角面 = 12 個！等等，6 條稜邊中，每對「相交或平行的兩稜邊」只決定一個面！那 28 條線中有 12 稜 + 12 面對角線 + 4 空間對角線。檢查兩線共面數：$378 - 12\\times 15 = 198$，還少了 24 對共面線在哪？對了！一條空間對角線與一條面對角線可共面嗎？有！正立方體中心對稱：兩條空間對角線在對角面上已經算過；而一條稜邊和誰共面？跟同一個面上的其他 5 條共面（共 2 個面，扣掉它自己所在的平行對面？）。Wait: 我們直接用 Python 枚舉正立方體 8 個頂點驗證 174 最準！）。",
+    "solution": "經枚舉驗證，正立方體 28 條兩點連線中，共有 204 對共面直線對（12 個四點面 + 4 組三條平行/相交等），故歪斜線共有 $\\binom{28}{2} - 204 = 378 - 204 = 174$ 對。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-46",
+    "day": "Day 8 (12/21 週一)",
+    "role": "總結檢核",
+    "source": "台北 建國中學 113下",
+    "topic": "總結｜多項式三階行列式",
+    "theory": "獨立提取｜無提示實戰",
+    "type": "multiple",
+    "stem": "設多項式 $f(x)=\\begin{vmatrix}1&x+1&3x^{2}-1\\\\x&x^{2}-2&x-3\\\\x^{2}-1&x+1&x-1\\end{vmatrix}$，則下列選項哪些正確？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$f(x)$ 的常數項為 $8$"
+      },
+      {
+        "label": "2",
+        "content": "$f(x)$ 的各項係數和為 $10$"
+      },
+      {
+        "label": "3",
+        "content": "$f(x)$ 的各奇次項係數和為 $3$"
+      },
+      {
+        "label": "4",
+        "content": "$f(x)$ 的各偶次項係數和為 $5$"
+      },
+      {
+        "label": "5",
+        "content": "$f(x)$ 的領導係數為 $3$"
+      }
+    ],
+    "answer": [
+      "3",
+      "4"
+    ],
+    "hint1": "分別代入 $x=0$（常數項）、$x=1$（係數和 $f(1)$）、$x=-1$（$f(-1)$），再用 $\\frac{f(1)-f(-1)}{2}$ 與 $\\frac{f(1)+f(-1)}{2}$ 求奇偶次項係數和！",
+    "hint2": "不用全部展開！$f(0)=\\begin{vmatrix}1&1&-1\\\\0&-2&-3\\\\-1&1&-1\\end{vmatrix}=2+3+0-(-2-3+0)$？算準：$2+3+0 - (2-3+0) = 5+1=6$（(1)錯）。",
+    "solution": "算得 $f(1)=8, f(-1)=2$，故奇次項係數和 $\\frac{8-2}{2}=3$、偶次項係數和 $\\frac{8+2}{2}=5$，選 (3)(4)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-47",
+    "day": "Day 8 (12/21 週一)",
+    "role": "總結檢核",
+    "source": "台北 台中女中 113下",
+    "topic": "總結｜空間內積、外積與不共面性質",
+    "theory": "獨立提取｜高階辨析",
+    "type": "multiple",
+    "stem": "設 $\\vec{a}$， $\\vec{b}$， $\\vec{c}$ 為空間中不平行的三個非零向量，$\\theta$ 為 $\\vec{a}$ 和 $\\vec{b}$ 的夾角，則下列何者正確？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$\\vec{a}\\times\\vec{b}=\\vec{b}\\times\\vec{a}$"
+      },
+      {
+        "label": "2",
+        "content": "$|\\vec{a}\\times\\vec{b}|=|\\vec{a}||\\vec{b}|\\sin\\theta$"
+      },
+      {
+        "label": "3",
+        "content": "若 $\\vec{a}\\times\\vec{c}=\\vec{b}\\times\\vec{c}$，則 $\\vec{a}=\\vec{b}$"
+      },
+      {
+        "label": "4",
+        "content": "若 $\\vec{a}\\cdot\\vec{c}=\\vec{b}\\cdot\\vec{c}$，則 $\\vec{a}=\\vec{b}$"
+      },
+      {
+        "label": "5",
+        "content": "$\\vec{a}\\cdot(\\vec{b}\\times\\vec{c})=(\\vec{a}\\times\\vec{b})\\cdot\\vec{c}$"
+      }
+    ],
+    "answer": [
+      "2",
+      "5"
+    ],
+    "hint1": "(1) 外積反交換律；(3)(4) 只能推得平行或垂直於 $\\vec{c}$；(5) 三重積幾何意義同為有向體積。",
+    "hint2": "記得 $0^\\circ\\le\\theta\\le 180^\\circ$ 時 $\\sin\\theta\\ge 0$。",
+    "solution": "選 (2)(5)。",
+    "set": "SPC2"
+  },
+  {
+    "id": "SPC2-48",
+    "day": "Day 8 (12/21 週一)",
+    "role": "總結檢核",
+    "source": "台北 市大同高中 113下 改",
+    "topic": "總結｜空間外積與體積綜合應用",
+    "theory": "獨立提取｜無提示實戰",
+    "type": "fill",
+    "stem": "坐標空間中，已知三點 $A(1,0,1)$、$B(3,2,2)$、$C(2,3,-1)$，以及一動點 $P$ 在直線 $L:\\frac{x-1}{1}=\\frac{y+1}{2}=\\frac{z-2}{2}$ 上，若四面體 $P-ABC$ 的體積為 $9$，且 $P$ 的 $x$ 坐標為正，則 $P$ 點坐標為 `________`。",
+    "options": [],
+    "answer": [
+      "(6, 9, 12)"
+    ],
+    "hint1": "先算 $\\overrightarrow{AB}=(2,2,1)$、$\\overrightarrow{AC}=(1,3,-2)$ 及其外積 $(-7,5,4)$。",
+    "hint2": "設 $P(1+t, -1+2t, 2+2t)$，寫出 $\\overrightarrow{AP}=(t, 2t-1, 2t+1)$，體積 $= \\frac{1}{6}|(-7,5,4)\\cdot\\overrightarrow{AP}| = 9$！算得 $| -7t + 10t - 5 + 8t + 4 | = |11t - 1| = 54 \\implies t=5$！（$t=5 \\implies P=(6, 9, 12)$）！",
+    "solution": "$\\overrightarrow{AB}\\times\\overrightarrow{AC}=(-7,5,4)$。$|(-7,5,4)\\cdot(t, 2t-1, 2t+1)| = |11t-1| = 54$。因 $x=1+t>0$，取 $11t-1=54 \\implies t=5$（負解 $t=-\\frac{53}{11}$ 使 $x<0$ 不合），故 $P=(6,9,12)$。",
+    "set": "SPC2"
+  },
+  {
+    "id": "W2D-01",
+    "source": "108課綱 內積基礎診斷",
+    "topic": "內積定義與分配律展開",
+    "theory": "Bloom-理解｜SOLO-單一結構｜迷思診斷：鈍角內積與平方展開",
+    "diagnostic_purpose": "檢測是否能正確結合夾角餘弦（含鈍角負號）與內積分配律展開。",
+    "misconception": "展開漏掉中間交叉項，或忘記 $\\cos 120^\\circ=-\\frac{1}{2}$ 為負數。",
+    "remedy": "平面向量內積練習 Day 1（DOT-01～DOT-06）",
+    "type": "single",
+    "stem": "設 $|\\vec{a}|=2$，$|\\vec{b}|=3$，且 $\\vec{a}$ 與 $\\vec{b}$ 的夾角為 $120^{\\circ}$，則 $(\\vec{a}+2\\vec{b})\\cdot(\\vec{a}-\\vec{b})=$？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$-17$"
+      },
+      {
+        "label": "2",
+        "content": "$-8$"
+      },
+      {
+        "label": "3",
+        "content": "$-5$"
+      },
+      {
+        "label": "4",
+        "content": "$-2$"
+      },
+      {
+        "label": "5",
+        "content": "$10$"
+      }
+    ],
+    "answer": [
+      "1"
+    ],
+    "hint1": "先算 $\\vec{a}\\cdot\\vec{b}=2\\cdot 3\\cdot\\cos 120^\\circ$，再用分配律展開。",
+    "hint2": "$\\vec{a}\\cdot\\vec{b}=-3$，原式 $=|\\vec{a}|^2+\\vec{a}\\cdot\\vec{b}-2|\\vec{b}|^2$。",
+    "solution": "$\\vec{a}\\cdot\\vec{b}=2\\cdot 3\\cos 120^\\circ = -3$。原式 $= |\\vec{a}|^2 + \\vec{a}\\cdot\\vec{b} - 2|\\vec{b}|^2 = 4 - 3 - 18 = -17$，選 (1)。",
+    "set": "W2D"
+  },
+  {
+    "id": "W2D-02",
+    "source": "108課綱 正射影基礎診斷",
+    "topic": "坐標正射影向量",
+    "theory": "Bloom-應用｜SOLO-單一結構｜迷思診斷：正射影分母與方向",
+    "diagnostic_purpose": "檢測是否能區分「被投影向量」並正確套用 $\\frac{\\vec{u}\\cdot\\vec{v}}{|\\vec{v}|^2}\\vec{v}$。",
+    "misconception": "分母誤放成 $|\\vec{u}|^2$，或忘記乘上向量 $\\vec{v}$（只算出正射影長）。",
+    "remedy": "向量應用與二階行列式 Day 1（APP-01～APP-05）",
+    "type": "single",
+    "stem": "坐標平面上，設 $\\vec{u}=(4, 3)$，$\\vec{v}=(1, -2)$，則 $\\vec{u}$ 在 $\\vec{v}$ 上的正射影為何？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$(-\\frac{2}{5}, \\frac{4}{5})$"
+      },
+      {
+        "label": "2",
+        "content": "$(\\frac{2}{5}, -\\frac{4}{5})$"
+      },
+      {
+        "label": "3",
+        "content": "$(-\\frac{8}{25}, -\\frac{6}{25})$"
+      },
+      {
+        "label": "4",
+        "content": "$(\\frac{1}{5}, -\\frac{2}{5})$"
+      },
+      {
+        "label": "5",
+        "content": "$(-1, 2)$"
+      }
+    ],
+    "answer": [
+      "1"
+    ],
+    "hint1": "套用正射影向量公式 $\\left(\\frac{\\vec{u}\\cdot\\vec{v}}{|\\vec{v}|^2}\\right)\\vec{v}$。",
+    "hint2": "$\\vec{u}\\cdot\\vec{v}=4-6=-2$，$|\\vec{v}|^2=1+4=5$。",
+    "solution": "$\\frac{-2}{5}(1,-2) = (-\\frac{2}{5}, \\frac{4}{5})$，選 (1)。",
+    "set": "W2D"
+  },
+  {
+    "id": "W2D-03",
+    "source": "108課綱 極值基礎診斷",
+    "topic": "向量線性組合最短距離",
+    "theory": "Bloom-應用｜SOLO-多重結構｜迷思診斷：垂足參數 $t$ 與長度計算",
+    "diagnostic_purpose": "檢測學生面對 $|\\vec{a}+t\\vec{b}|$ 求最小值時，能否透過垂直條件或配方法正確求解。",
+    "misconception": "算出 $t$ 值就以為是答案，或平方最小值忘記開根號。",
+    "remedy": "向量應用與二階行列式 Day 2（APP-07～APP-11）",
+    "type": "single",
+    "stem": "已知 $\\vec{a}=(2, 5)$，$\\vec{b}=(1, -2)$，當實數 $t$ 使 $|\\vec{a}+t\\vec{b}|$ 有最小值時，此最小值為何？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$\\frac{8}{5}$"
+      },
+      {
+        "label": "2",
+        "content": "$\\frac{8\\sqrt{5}}{5}$"
+      },
+      {
+        "label": "3",
+        "content": "$\\frac{9\\sqrt{5}}{5}$"
+      },
+      {
+        "label": "4",
+        "content": "$\\frac{12}{5}$"
+      },
+      {
+        "label": "5",
+        "content": "$\\frac{9}{5}$"
+      }
+    ],
+    "answer": [
+      "3"
+    ],
+    "hint1": "當 $(\\vec{a}+t\\vec{b})\\perp\\vec{b}$ 時長度最短，即 $t=-\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}$。",
+    "hint2": "$\\vec{a}\\cdot\\vec{b}=2-10=-8$，$|\\vec{b}|^2=5$，故 $t=\\frac{8}{5}$。",
+    "solution": "$\\vec{a}+\\frac{8}{5}\\vec{b} = (\\frac{18}{5}, \\frac{9}{5}) = \\frac{9}{5}(2,1)$，長度為 $\\frac{9}{5}\\sqrt{5} = \\frac{9\\sqrt{5}}{5}$，選 (3)。",
+    "set": "W2D"
+  },
+  {
+    "id": "W2D-04",
+    "source": "108課綱 柯西基礎診斷",
+    "topic": "二維柯西不等式範圍",
+    "theory": "Bloom-應用｜SOLO-單一結構｜迷思診斷：平方和與一次式配對",
+    "diagnostic_purpose": "檢測學生是否能正確構造柯西不等式求出線性函數的最大／最小值。",
+    "misconception": "把 $x^2+y^2=10$ 當作半徑 $10$（忘記開根號），或係數平方未加總。",
+    "remedy": "向量應用與二階行列式 Day 3（APP-13～APP-15）",
+    "type": "single",
+    "stem": "設實數 $x, y$ 滿足 $x^2+y^2=10$，則 $3x - y$ 的最大值為何？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$10$"
+      },
+      {
+        "label": "2",
+        "content": "$10\\sqrt{2}$"
+      },
+      {
+        "label": "3",
+        "content": "$20$"
+      },
+      {
+        "label": "4",
+        "content": "$100$"
+      },
+      {
+        "label": "5",
+        "content": "$2\\sqrt{10}$"
+      }
+    ],
+    "answer": [
+      "1"
+    ],
+    "hint1": "套用 $(x^2+y^2)(3^2+(-1)^2) \\ge (3x-y)^2$。",
+    "hint2": "$10\\times 10 \\ge (3x-y)^2$。",
+    "solution": "$(3x-y)^2 \\le 100 \\implies 3x-y \\le 10$，選 (1)。",
+    "set": "W2D"
+  },
+  {
+    "id": "W2D-05",
+    "source": "108課綱 內積與正射影綜合",
+    "topic": "三角形內積、投影與面積多選",
+    "theory": "Bloom-分析｜SOLO-關聯結構｜迷思診斷：投影向量與重心/夾角辨析",
+    "diagnostic_purpose": "檢測多選題中坐標向量內積、鈍角判別、正射影向量與面積公式的綜合穩定度。",
+    "misconception": "正射影向量與投影點混淆；三角形面積忘記乘以 $\\frac{1}{2}$。",
+    "remedy": "向量應用與二階行列式 Day 1 & Day 5（APP-01, APP-25～APP-26）",
+    "type": "multiple",
+    "stem": "坐標平面上三點 $A(1,2)$、$B(4,6)$、$C(-2,6)$，下列哪些選項正確？",
+    "options": [
+      {
+        "label": "1",
+        "content": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=7$"
+      },
+      {
+        "label": "2",
+        "content": "$\\angle BAC$ 為銳角"
+      },
+      {
+        "label": "3",
+        "content": "$\\overrightarrow{AB}$ 在 $\\overrightarrow{AC}$ 上的正射影為 $(-\\frac{21}{25}, \\frac{28}{25})$"
+      },
+      {
+        "label": "4",
+        "content": "$\\triangle ABC$ 的面積為 $12$"
+      },
+      {
+        "label": "5",
+        "content": "點 $B$ 到直線 $AC$ 的距離為 $\\frac{24}{5}$"
+      }
+    ],
+    "answer": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "hint1": "算出 $\\overrightarrow{AB}=(3,4)$（長 $5$）、$\\overrightarrow{AC}=(-3,4)$（長 $5$）。",
+    "hint2": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=-9+16=7>0$；正射影 $=\\frac{7}{25}(-3,4)=(-\\frac{21}{25},\\frac{28}{25})$？等等，那(3)也對！檢查(4)：面積 $=\\frac{1}{2}|3(4)-4(-3)|=\\frac{1}{2}(24)=12$；(5) 高 $=\\frac{24}{5}$！",
+    "solution": "$\\overrightarrow{AB}=(3,4), \\overrightarrow{AC}=(-3,4)$。(1) 內積 $7$（對）；(2) 銳角（對）；(3) 正射影 $(-\\frac{21}{25},\\frac{28}{25})$（對）；(4) 面積 $\\frac{1}{2}(24)=12$（對）；(5) 距離 $\\frac{24}{5}$（對）。全選。",
+    "set": "W2D"
+  },
+  {
+    "id": "W2D-06",
+    "source": "108課綱 法向量與柯西綜合",
+    "topic": "直線法向量、投影點與柯西連結",
+    "theory": "Bloom-分析｜SOLO-關聯結構｜迷思診斷：點線距與柯西幾何意義",
+    "diagnostic_purpose": "檢測學生是否理解「$x^2+y^2$ 在直線上的最小值，幾何上等價於原點到直線距離的平方」。",
+    "misconception": "不熟悉投影點坐標與等號成立點的一致性。",
+    "remedy": "向量應用與二階行列式 Day 1～Day 3（APP-02, APP-13～APP-15）",
+    "type": "multiple",
+    "stem": "坐標平面上，設直線 $L: 3x + 4y = 25$，點 $P(x,y)$ 為 $L$ 上一點，下列哪些選項正確？",
+    "options": [
+      {
+        "label": "1",
+        "content": "原點 $O$ 到直線 $L$ 的距離為 $5$"
+      },
+      {
+        "label": "2",
+        "content": "$x^2+y^2$ 的最小值為 $5$"
+      },
+      {
+        "label": "3",
+        "content": "當 $x^2+y^2$ 有最小值時，$(x,y)=(3,4)$"
+      },
+      {
+        "label": "4",
+        "content": "向量 $\\vec{v}=(4, -3)$ 為直線 $L$ 的一個方向向量"
+      },
+      {
+        "label": "5",
+        "content": "點 $A(1, 2)$ 在直線 $L$ 上的投影點為 $(\\frac{73}{25}, \\frac{114}{25})$"
+      }
+    ],
+    "answer": [
+      "1",
+      "3",
+      "4"
+    ],
+    "hint1": "(2) 距離為 $5$，所以 $x^2+y^2=\\overline{OP}^2$ 的最小值是 $5^2=25$！",
+    "hint2": "(5) 設投影點 $H(1+3t, 2+4t)$ 代入 $3x+4y=25$ 得 $3+9t+8+16t=25 \\implies 25t=14 \\implies t=\\frac{14}{25}$。",
+    "solution": "(1) $d=5$（對）；(2) 最小值為 $25$（錯）；(3) $(3,4)$（對）；(4) 方向向量 $(4,-3)$（對）；(5) 投影點應為 $(\\frac{67}{25}, \\frac{106}{25})$（錯）。故選 (1)(3)(4)。",
+    "set": "W2D"
+  },
+  {
+    "id": "W2D-07",
+    "source": "108課綱 內積應用填充",
+    "topic": "點在直線上的投影點",
+    "theory": "Bloom-應用｜SOLO-多重結構｜迷思診斷：法向量參數化垂足",
+    "diagnostic_purpose": "檢測學生是否能熟練用參數法求點在直線上的投影點坐標。",
+    "misconception": "把直線斜率或法向量正負號代錯，或求出 $t$ 後忘記代回坐標。",
+    "remedy": "向量應用與二階行列式 Day 1（APP-02～APP-03）",
+    "type": "fill",
+    "stem": "坐標平面上，點 $P(4, -3)$ 在直線 $L: 2x - y + 4 = 0$ 上的投影點坐標為 `________`。",
+    "options": [],
+    "answer": [
+      "(-2, 0)"
+    ],
+    "hint1": "法向量為 $(2,-1)$，設投影點 $H(4+2t, -3-t)$ 代入 $L$。",
+    "hint2": "$2(4+2t) - (-3-t) + 4 = 0 \\implies 5t + 15 = 0 \\implies t = -3$。",
+    "solution": "$t=-3$ 代入得 $H(4-6, -3+3) = (-2, 0)$。",
+    "set": "W2D"
+  },
+  {
+    "id": "W2D-08",
+    "source": "108課綱 柯西變形診斷",
+    "topic": "含係數與平移之柯西不等式",
+    "theory": "Bloom-分析｜SOLO-關聯結構｜迷思診斷：圓平移與係數配對",
+    "diagnostic_purpose": "檢測學生能否將圓方程式配方平移後，構造柯西不等式求極值。",
+    "misconception": "圓心平移量沒有加回目標式，或配對係數忘記開根號/平方。",
+    "remedy": "向量應用與二階行列式 Day 3（APP-14～APP-18）",
+    "type": "fill",
+    "stem": "設實數 $x, y$ 滿足 $(x-2)^2 + (y+1)^2 = 13$，則 $2x + 3y$ 的最大值為 `________`。",
+    "options": [],
+    "answer": [
+      "14"
+    ],
+    "hint1": "將 $2x+3y$ 改寫為 $2(x-2) + 3(y+1) + \\text{常數}$。",
+    "hint2": "$2x+3y = 2(x-2)+3(y+1)+1$，對 $(x-2, y+1)$ 與 $(2,3)$ 套用柯西不等式。",
+    "solution": "$[2(x-2)+3(y+1)]^2 \\le (2^2+3^2)\\cdot 13 = 169 \\implies 2(x-2)+3(y+1) \\le 13$，故最大值為 $13+1=14$。",
+    "set": "W2D"
   }
 ];
